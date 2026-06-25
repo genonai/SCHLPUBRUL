@@ -1,16 +1,16 @@
 {
   "law_id": "2134199",
-  "mst": "2200000135993",
+  "mst": "2200000163301",
   "law_name": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침",
   "law_abbr": "",
   "law_type": "공단규정",
   "doc_target": "pi",
   "doc_kind": "공단정관",
   "adm_uid": "pi:2134199",
-  "promulgation_no": "2024-05",
-  "promulgation_date": "20241010",
-  "enforcement_date": "20241010",
-  "revision_date": "20241010",
+  "promulgation_no": "2026-12",
+  "promulgation_date": "20260625",
+  "enforcement_date": "20260625",
+  "revision_date": "20260625",
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
@@ -19,7 +19,7 @@
     "담당자명": "",
     "행정규칙종류코드": "B0029",
     "행정규칙명": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침",
-    "발령일자": "20241010",
+    "발령일자": "20260625",
     "행정규칙종류": "공단규정",
     "제개정구분코드": "200403",
     "조문형식여부": "Y",
@@ -27,11 +27,11 @@
     "전화번호": "02-3396-9841",
     "제개정구분명": "일부개정",
     "소관부처코드": "B552038",
-    "생성일자": "20260629",
+    "생성일자": "20261224",
     "행정규칙ID": "2134199",
     "담당부서기관코드": "B552038",
-    "발령번호": "2024-05",
-    "행정규칙일련번호": "2200000135993"
+    "발령번호": "2026-12",
+    "행정규칙일련번호": "2200000163301"
   },
   "amendment_text": "",
   "revision_reason": "",
@@ -65,9 +65,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0001",
             "reference_id": "law:공직자의이해충돌방지법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json"
           }
         ],
         "images": [],
@@ -78,9 +76,29 @@
         "article_title": "정의",
         "chapter": "",
         "chapter_path": "",
-        "content": "제2조(정의) ① 이해충돌방지담당관은 법 제25조 및 영 제31조에 따라 한국국제보건의료재단의 이해충돌 방지 제도의 운영을 담당하는 자로서 소관 업무 부서의 장을 말한다.② 공직자란 법 제2조제2호 각 목의 어느 하나에 해당하는 자를 말한다. <개정 2024. 10. 10.>",
+        "content": "제2조(정의) ① 이해충돌방지담당관은 법 제25조 및 영 31조에 따라 한국국제보건의료재단의 이해충돌 방지 제도의 운영을 담당하는 자로서 감사부서의 장으로 한다. <개정 2026. 6. 25.>② 공직자란 법 제2조제2호 각 목의 어느 하나에 해당하는 자를 말한다. <개정 2024. 10. 10.>",
         "enforcement_date": "",
         "relations": [
+          {
+            "relation_type": "citation",
+            "delegation_type": null,
+            "target_category": "법령",
+            "source_article_no": "제2조",
+            "source_clause": "제2조제1항",
+            "link_text": "법",
+            "line_text": "",
+            "target_law_name": "공직자의 이해충돌 방지법",
+            "target_article_no": "",
+            "target_article_title": "",
+            "target_mst": "",
+            "source_admrul_seq": "2134199",
+            "target_url": "https://www.law.go.kr/법령/공직자의 이해충돌 방지법",
+            "resolve_method": "render",
+            "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0002",
+            "reference_id": "law:공직자의이해충돌방지법#DOC",
+            "target_repo": "LAW",
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
+          },
           {
             "relation_type": "citation",
             "delegation_type": null,
@@ -99,53 +117,27 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0002",
             "reference_id": "law:공직자의이해충돌방지법#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
             "delegation_type": null,
             "target_category": "법령",
             "source_article_no": "제2조",
-            "source_clause": "제2조제1항",
-            "link_text": "영",
+            "source_clause": "제2조제2항",
+            "link_text": "법",
             "line_text": "",
-            "target_law_name": "공직자의 이해충돌 방지법 시행령",
+            "target_law_name": "공직자의 이해충돌 방지법",
             "target_article_no": "",
             "target_article_title": "",
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/법령/공직자의 이해충돌 방지법 시행령",
+            "target_url": "https://www.law.go.kr/법령/공직자의 이해충돌 방지법",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0002",
-            "reference_id": "law:공직자의이해충돌방지법시행령#DOC",
+            "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
-          },
-          {
-            "relation_type": "citation",
-            "delegation_type": null,
-            "target_category": "법령",
-            "source_article_no": "제2조",
-            "source_clause": "제2조제1항",
-            "link_text": "제31조",
-            "line_text": "",
-            "target_law_name": "공직자의 이해충돌 방지법 시행령",
-            "target_article_no": "제31조",
-            "target_article_title": "",
-            "target_mst": "",
-            "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/법령/공직자의 이해충돌 방지법 시행령/제31조",
-            "resolve_method": "render",
-            "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0002",
-            "reference_id": "law:공직자의이해충돌방지법시행령#JO0031",
-            "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -165,9 +157,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0002",
             "reference_id": "law:공직자의이해충돌방지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -199,9 +189,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0003",
             "reference_id": "law:공직자의이해충돌방지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -221,9 +209,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0003",
             "reference_id": "law:공직자의이해충돌방지법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -243,9 +229,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0003",
             "reference_id": "law:공직자의이해충돌방지법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -265,9 +249,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0003",
             "reference_id": "law:공직자의이해충돌방지법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -287,9 +269,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0003",
             "reference_id": "law:공직자의이해충돌방지법시행령#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json"
           }
         ],
         "images": [],
@@ -321,9 +301,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -343,9 +321,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "reference_id": "law:공직자의이해충돌방지법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -364,18 +340,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350497",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978845",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "target_unit": "BJ0001",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지1_사적이해관계자 신고 및 회피 신청서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "citation",
@@ -395,9 +366,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -417,9 +386,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "reference_id": "law:공직자의이해충돌방지법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -438,18 +405,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350503",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978851",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "target_unit": "BJ0002",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지2_공직자의 직무 수행 관련 기피 신청서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "citation",
@@ -469,9 +431,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -491,9 +451,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "reference_id": "law:공직자의이해충돌방지법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -512,18 +470,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350509",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978857",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "target_unit": "BJ0003",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지3_기피 신청에 대한 의견서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -534,7 +487,7 @@
         "article_title": "사적이해관계자의 신고 등에 대한 조치",
         "chapter": "",
         "chapter_path": "",
-        "content": "제5조(사적이해관계자의 신고 등에 대한 조치) ① 이해충돌방지담당관은 법 제5조제1항에 따른 신고 및 회피 신청, 같은 조 제2항에 따른 기피 신청을 받은 날로부터 7일 이내에 법 제7조제1항 및 제2항에 따른 조치가 이행될 수 있도록 신고 내용을 확인하고 필요시 이사장에게 신속히 보고해야 한다.② 제1항에 따른 업무를 수행하는 이해충돌방지담당관은 신고ㆍ회피 신청을 한 공직자 및 기피 신청의 대상이 된 공직자를 지휘ㆍ감독하는 상급자 또는 이사장의 의견을 들을 수 있다. <개정 2024. 10. 10.>③ 이사장이 공직자에게 법 제7조제1항 또는 제2항에 따른 조치를 한 경우 이해충돌방지담당관은 같은 조 제3항에 따라 해당 공직자와 기피를 신청한 자에게 지체 없이 그 내용을 [별지 제4호서식]에 따른 서면으로 통보해야 한다.④ 이해충돌방지담당관은 신고ㆍ회피 신청을 한 공직자 및 기피 신청의 대상이 된 공직지가 이사장인 경우, 사무총장(사무총장이 없는 경우 이에 상당하는 자를 포함한다)의 의견을 들어 법 제7조에 따른 조치의 내용을 [별지 제4호서식]에 따른 서면으로 이사장에게 통보해야 한다. <신설 2024. 10. 10.>⑤ 이해충돌방지담당관은 법 제7조제2항에 따른 조치를 통보한 경우, 이해충돌방지담당관 또는 다른 공직자는 신고ㆍ신청을 한 공직자 및 기피 신청의 대상이 된 공직자에 대해 해당직무수행이 완료된 날부터 30일 이내에 공정한 직무수행 여부를 [별지 제5호서식]에 따른 서면으로 확인ㆍ점검하여야 한다. <개정 2024. 10. 10.>⑥ 재단 소속 공직자는 직무관련자(직무관련자의 대리인을 포함한다)가 사적이해관계자가 아닌 경우에도 공정한 직무 수행을 저해할 우려가 있다고 스스로 판단하여 법 제7조제1항 각 호의 조치를 신청하는 경우 [별지 제6호서식]을 작성하여 이해충돌방지담당관에게 서면으로 제출해야 한다. 이 경우 신청을 위한 조치와 관련하여서는 제1항부터 제5항까지를 준용한다.⑦ 법 제16조에 따른 공무수행사인의 경우 제4조 및 제5조제1항부터 제6항까지를 준용한다. <신설 2024. 10. 10.>",
+        "content": "제5조(사적이해관계자의 신고 등에 대한 조치) ① 이해충돌방지담당관은 법 제5조제1항에 따른 신고 및 회피 신청, 같은 조 제2항에 따른 기피 신청을 받은 날로부터 7일 이내에 법 제7조제1항 및 제2항에 따른 조치가 이행될 수 있도록 신고 내용을 확인하고 필요시 이사장에게 신속히 보고해야 한다.② 제1항에 따른 업무를 수행하는 이해충돌방지담당관은 신고ㆍ회피 신청을 한 공직자 및 기피 신청의 대상이 된 공직자를 지휘ㆍ감독하는 상급자 또는 이사장의 의견을 들을 수 있다. <개정 2024. 10. 10.>③ 이사장이 공직자에게 법 제7조제1항 또는 제2항에 따른 조치를 한 경우 이해충돌방지담당관은 같은 조 제3항에 따라 해당 공직자와 기피를 신청한 자에게 지체 없이 그 내용을 [별지 제4호서식]에 따른 서면으로 통보해야 한다.④ 이해충돌방지담당관은 신고ㆍ회피 신청을 한 공직자 및 기피 신청의 대상이 된 공직자가 이사장인 경우, 사무총장(사무총장이 없는 경우 이에 상당하는 자를 포함한다)의 의견을 들어 법 제7조에 따른 조치의 내용을 [별지 제4호서식]에 따른 서면으로 이사장에게 통보해야 한다. <신설 2024. 10. 10.>⑤ 이해충돌방지담당관은 법 제7조제2항에 따른 조치를 통보한 경우, 이해충돌방지담당관 또는 다른 공직자는 신고ㆍ신청을 한 공직자 및 기피 신청의 대상이 된 공직자에 대해 해당직무수행이 완료된 날부터 30일 이내에 공정한 직무수행 여부를 [별지 제5호서식]에 따른 서면으로 확인ㆍ점검하여야 한다.  <개정 2024. 10. 10.>⑥ 재단 소속 공직자는 직무관련자(직무관련자의 대리인을 포함한다)가 사적이해관계자가 아닌 경우에도 공정한 직무 수행을 저해할 우려가 있다고 스스로 판단하여 법 제7조제1항 각 호의 조치를 신청하는 경우 [별지 제6호서식]을 작성하여 이해충돌방지담당관에게 서면으로 제출해야 한다. 이 경우 신청을 위한 조치와 관련하여서는 제1항부터 제5항까지를 준용한다.⑦ 법 제16조에 따른 공무수행사인의 경우 제4조 및 제5조제1항부터 제6항까지를 준용한다. <신설 2024. 10. 10.>",
         "enforcement_date": "",
         "relations": [
           {
@@ -555,9 +508,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -577,9 +528,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -599,9 +548,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -621,9 +568,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -643,9 +588,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -665,9 +608,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -686,18 +627,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350513",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978861",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "target_unit": "BJ0004",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지4_사적이해관계자의 신고 등에 대한 조치결과 통보서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "citation",
@@ -717,9 +653,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -739,9 +673,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -760,18 +692,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350513",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978861",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "target_unit": "BJ0004",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지4_사적이해관계자의 신고 등에 대한 조치결과 통보서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "citation",
@@ -791,9 +718,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -813,9 +738,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -834,18 +757,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350519",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978867",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "target_unit": "BJ0005",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지5_사적이해관계자 신고 등에 대한 공정한 직무수행 확인·점검서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "citation",
@@ -865,9 +783,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -887,9 +803,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#JO0007",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -908,18 +822,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350525",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978873",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "target_unit": "BJ0006",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0006",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지6_공직자의 공정한 직무 수행을 위한 조치 신청서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "citation",
@@ -939,9 +848,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -961,9 +868,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "law:공직자의이해충돌방지법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "internal_ref",
@@ -983,11 +888,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -998,7 +899,7 @@
         "article_title": "고위공직자 민간부문 업무활동 내역 제출ㆍ관리",
         "chapter": "",
         "chapter_path": "",
-        "content": "제6조(고위공직자 민간부문 업무활동 내역 제출ㆍ관리) ① 법 제2조제3호에 해당하는 고위공직자는 법 제8조제1항에 따라 그 직위에 임용되거나 임기를 개시하기 전 3년 이내에 민간 부문에서 업무활동을 한 경우, 그 활동 내역을 그 직위에 임용되거나 임기를 개시한 날부터 30일 이내에 [별지 제7호서식]을 작성하여 이해충돌방지담당관에게 서면으로 제출하여야 한다. <개정 2024. 10. 10.>② 고위공직자는 그 직위에 임용되거나 임기를 개시하기 전 3년 이내에 민간부문에서 업무활동을 한 내역이 없는 경우, 그 직위에 임용되거나 임기를 개시한 날부터 30일 이내에 [별지 제8호서식]을 작성하여 이해충돌방지담당관에게 서면으로 제출하여야 한다. <신설 2024. 10. 10.>③ 이해충돌방지담당관은 법 제1항 또는 제2항에 따라 제출받은 내역을 고위공직자의 겸직신고 사항, 선거공보, 기타 고위공직자의 민간부문 업무활동을 알 수 있는 자료와 비교하여 누락된 사항이 있거나 구체적이지 않은 경우, 해당 고위공직자에게 보완을 요구할 수 있다. <신설 2024. 10. 10.>④ 이해충돌방지담당관은 법 제8조제4항에 따라 다른 법령에서 정보공개가 금지되지 아니하는 범위에서 민간 부문 기관명, 직위 또는 직급, 주요 업무활동 내역과 활동 기간을 공개할 수 있다. <개정 2024. 10. 10.>",
+        "content": "제6조(고위공직자 민간부문 업무활동 내역 제출ㆍ관리) ① 법 제2조제3호에 해당하는 고위공직자는 법 제8조제1항에 따라 그 직위에 임용되거나 임기를 개시하기 전 3년 이내에 민간 부문에서 업무활동을 한 경우, 그 활동 내역을 그 직위에 임용되거나 임기를 개시한 날부터 30일 이내에 [별지 제7호서식]을 작성하여 이해충돌방지담당관에게 서면으로 제출하여야 한다. <개정 2024. 10. 10.>② 고위공직자는 그 직위에 임용되거나 임기를 개시하기 전 3년 이내에 민간부문에서 업무활동을 한 내역이 없는 경우, 그 직위에 임용되거나 임기를 개시한 날부터 30일 이내에 [별지 제8호서식]을 작성하여 이해충돌방지담당관에게 서면으로 제출하여야 한다. <신설 2024. 10. 10.>③ 이해충돌방지담당관은 법 제1항 또는 제2항에 따라 제출받은 내역을 고위공직자의 겸직신고 사항, 선거공보, 기타 고위공직자의 민간부문 업무활동을 알 수 있는 자료와 비교하여 누락된 사항이 있거나 구체적이지 않은 경우, 해당 고위공직자에게 보완을 요구할 수 있다. <신설 2024. 10. 10.>④ 이해충돌방지담당관은 법 제8조제4항에 따라 다른 법령에서 정보공개가 금지되지 아니하는 범위에서 민간 부문 기관명, 직위 또는 직급, 주요 업무활동 내역과 활동 기간을 공개할 수 있다.  <개정 2024. 10. 10.>",
         "enforcement_date": "",
         "relations": [
           {
@@ -1019,9 +920,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0006",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1041,9 +940,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0006",
             "reference_id": "law:공직자의이해충돌방지법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1063,9 +960,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0006",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1085,9 +980,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0006",
             "reference_id": "law:공직자의이해충돌방지법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1106,18 +999,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350531",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978879",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0006",
             "target_unit": "BJ0007",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0007",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지7_고위공직자의 민간부문 업무활동 내역서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1136,18 +1024,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350537",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978885",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0006",
             "target_unit": "BJ0008",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지8_고위공직자의 민간부문 업무활동 내역 없음 확인서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "citation",
@@ -1167,9 +1050,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0006",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1189,9 +1070,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0006",
             "reference_id": "law:공직자의이해충돌방지법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -1223,9 +1102,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0007",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1245,9 +1122,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0007",
             "reference_id": "law:공직자의이해충돌방지법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1266,18 +1141,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350541",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978889",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0007",
             "target_unit": "BJ0009",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0009",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지9_직무관련자와의 거래 신고서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "internal_ref",
@@ -1297,11 +1167,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0007",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -1333,9 +1199,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0008",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1355,9 +1219,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0008",
             "reference_id": "law:공직자의이해충돌방지법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1376,18 +1238,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350547",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978895",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0008",
             "target_unit": "BJ0010",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0010",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지10_직무 관련 외부활동 허가 신청서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1406,18 +1263,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350553",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978901",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0008",
             "target_unit": "BJ0011",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0011",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지11_직무 관련 외부활동 허가 통보서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1436,18 +1288,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350553",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978901",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0008",
             "target_unit": "BJ0011",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0011",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지11_직무 관련 외부활동 허가 통보서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -1479,9 +1326,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0009",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1501,9 +1346,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0009",
             "reference_id": "law:공직자의이해충돌방지법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1523,9 +1366,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0009",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1545,9 +1386,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0009",
             "reference_id": "law:공직자의이해충돌방지법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1566,18 +1405,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350557",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978905",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0009",
             "target_unit": "BJ0012",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0012",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지12_가족 채용 제한 여부 확인서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -1588,7 +1422,7 @@
         "article_title": "수의계약 체결 제한 대상 확인",
         "chapter": "",
         "chapter_path": "",
-        "content": "제10조(수의계약 체결 제한 대상 확인) ① 재단의 계약 업무를 담당하는 공직자는 물품ㆍ용역ㆍ공사 등의 수의계약을 체결하려는 경우 법 제12조제1항 각 호에 해당하는 수의계약 체결 제한 대상인지를 확인하기 위해 계약의 상대방으로부터 [별지 제13호서식]에 따른 확인서를 제출받아야 한다. <개정 2024. 10. 10.>② 이사장은 고위공직자의 재산공개사항, 겸직신고 사항, 기타 법 제12조제1항 각 호에 해당하는 자인지를 확인할 수 있는 자료를 참고하여 법 제12조제1항에 따른 수의계약의 상대방이 같은 항 각 호의 어느 하나에 해당하는 자인지를 확인할 수 있다. <신설 2024. 10. 10.>[제9조에서 이동 <2024. 10. 10.>]",
+        "content": "제10조(수의계약 체결 제한 대상 확인) ① 재단의 계약 업무를 담당하는 공직자는 물품ㆍ용역ㆍ공사 등의 수의계약을 체결하려는 경우 법 제12조제1항 각 호에 해당하는 수의계약 체결 제한 대상인지를 확인하기 위해 계약의 상대방으로부터 [별지 제13호서식]에 따른 확인서를 제출받아야 한다. <개정 2024. 10. 10.>② 이사장은 고위공직자의 재산공개사항, 겸직신고 사항, 기타 법 제12조제1항 각 호에 해당하는 자인지를 확인할 수 있는 자료를 참고하여 법 제12조제1항에 따른 수의계약의 상대방이 같은 항 각 호의 어느 하나에 해당하는 자인지를 확인할 수 있다.  <신설 2024. 10. 10.>[제9조에서 이동 <2024. 10. 10.>]",
         "enforcement_date": "",
         "relations": [
           {
@@ -1609,9 +1443,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0010",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1631,9 +1463,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0010",
             "reference_id": "law:공직자의이해충돌방지법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -1652,18 +1482,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350561",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978909",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0010",
             "target_unit": "BJ0013",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0013",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지13_수의계약 체결 제한 여부 확인서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "citation",
@@ -1683,9 +1508,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0010",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1705,9 +1528,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0010",
             "reference_id": "law:공직자의이해충돌방지법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1727,9 +1548,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0010",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1749,9 +1568,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0010",
             "reference_id": "law:공직자의이해충돌방지법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -1762,7 +1579,7 @@
         "article_title": "공공기관 물품 등의 사적 사용ㆍ수익 금지",
         "chapter": "",
         "chapter_path": "",
-        "content": "제11조(공공기관 물품 등의 사적 사용ㆍ수익 금지) ① 재단 소속 공직자는 법 제13조에 따라 재단이 소유하거나 임차한 물품ㆍ차량ㆍ선박ㆍ항공기ㆍ건물ㆍ토지ㆍ시설 등을 사적인 용도로 사용ㆍ수익하거나 제3자로 하여금 사용ㆍ수익하게 하여서는 아니 된다. 다만, 다른 법령ㆍ기준 또는 사회상규에 따라 허용되는 경우에는 그러하지 아니한다.② 재단은 재단이 소유하거나 임차한 물품ㆍ차량ㆍ선박ㆍ항공기ㆍ건물ㆍ토지ㆍ시설 등의 사용에 대해 법령ㆍ기준으로 정하여 관리한다.[본조신설 2024. 10. 10.]",
+        "content": "제11조(공공기관 물품 등의 사적 사용ㆍ수익 금지) ①재단 소속 공직자는 법 제13조에 따라 재단이 소유하거나 임차한 물품ㆍ차량ㆍ선박ㆍ항공기ㆍ건물ㆍ토지ㆍ시설 등을 사적인 용도로 사용ㆍ수익하거나 제3자로 하여금 사용ㆍ수익하게 하여서는 아니 된다. 다만, 다른 법령ㆍ기준 또는 사회상규에 따라 허용되는 경우에는 그러하지 아니한다.② 재단은 재단이 소유하거나 임차한 물품ㆍ차량ㆍ선박ㆍ항공기ㆍ건물ㆍ토지ㆍ시설 등의 사용에 대해 법령ㆍ기준으로 정하여 관리한다.[본조신설 2024. 10. 10.]",
         "enforcement_date": "",
         "relations": [
           {
@@ -1783,9 +1600,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0011",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1805,9 +1620,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0011",
             "reference_id": "law:공직자의이해충돌방지법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -1818,7 +1631,7 @@
         "article_title": "직무상 비밀 등 이용 금지",
         "chapter": "",
         "chapter_path": "",
-        "content": "제12조(직무상 비밀 등 이용 금지) ① 재단 소속 공직자(공직자가 아니게 된 날부터 3년이 경과하지 아니한 사람을 포함하되, 다른 법률에서 이와 달리 규정하고 있는 경우에는 그 법률에서 규정한 바에 따른다. 이하 이 조에서 같다)는 법 제14조제1항에 따라 직무수행 중 알게 된 비밀 또는 재단의 미공개정보(재물 또는 재산상 이직의 취득 여부의 판단에 중대한 영향을 미칠 수 있는 정보로서 불특정 다수인이 알 수 있도록 공개되기 전의 것을 말한다. 이하 이 조에서 같다)를 이용하여 재물 또는 재산상의 이익을 취득하거나 제3자로 하여금 재물 또는 재산상의 이익을 취득하게 하여서는 아니 된다.② 법 제14조제2항에 따라 공직자로부터 직무상 비밀 또는 재단의 미공개정보임을 알면서도 제공받거나 부정한 방법으로 취득한 자는 이를 이용하여 재물 또는 재산상의 이익을 취득하여서는 아니 된다.③ 법 제14조제3항에 따라 재단 소속 공직자는 직무수행 중 알게 된 비밀 또는 재단의 미공개정보를 사적 이익을 위하여 이용하거나 제3자로 하여금 이용하게 하여서는 아니 된다.[본조신설 2024. 10. 10.]",
+        "content": "제12조(직무상 비밀 등 이용 금지) ① 재단 소속 공직자(공직자가 아니게 된 날부터 3년이 경과하지 아니한 사람을 포함하되, 다른 법률에서 이와 달리 규정하고 있는 경우에는 그 법률에서 규정한 바에 따른다. 이하 이 조에서 같다)는 법 제14조제1항에 따라 직무수행 중 알게 된 비밀 또는 재단의 미공개정보(재물 또는 재산상 이익의 취득 여부의 판단에 중대한 영향을 미칠 수 있는 정보로서 불특정 다수인이 알 수 있도록 공개되기 전의 것을 말한다. 이하 이 조에서 같다)를 이용하여 재물 또는 재산상의 이익을 취득하거나 제3자로 하여금 재물 또는 재산상의 이익을 취득하게 하여서는 아니 된다.② 법 제14조제2항에 따라 공직자로부터 직무상 비밀 또는 재단의 미공개정보임을 알면서도 제공받거나 부정한 방법으로 취득한 자는 이를 이용하여 재물 또는 재산상의 이익을 취득하여서는 아니 된다.③ 법 제14조제3항에 따라 재단 소속 공직자는 직무수행 중 알게 된 비밀 또는 재단의 미공개정보를 사적 이익을 위하여 이용하거나 제3자로 하여금 이용하게 하여서는 아니 된다.[본조신설 2024. 10. 10.]",
         "enforcement_date": "",
         "relations": [
           {
@@ -1839,9 +1652,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0012",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1861,9 +1672,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0012",
             "reference_id": "law:공직자의이해충돌방지법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1883,9 +1692,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0012",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1905,9 +1712,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0012",
             "reference_id": "law:공직자의이해충돌방지법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1927,9 +1732,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0012",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -1949,9 +1752,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0012",
             "reference_id": "law:공직자의이해충돌방지법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -1983,9 +1784,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0013",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2005,9 +1804,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0013",
             "reference_id": "law:공직자의이해충돌방지법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -2026,18 +1823,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350565",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978913",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0013",
             "target_unit": "BJ0014",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0014",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지14_퇴직자 사적 접촉 신고서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -2069,9 +1861,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0014",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2091,9 +1881,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0014",
             "reference_id": "law:공직자의이해충돌방지법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2113,9 +1901,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0014",
             "reference_id": "law:공직자의이해충돌방지법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -2147,9 +1933,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2169,9 +1953,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0021",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2191,9 +1973,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2213,9 +1993,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2235,9 +2013,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2257,9 +2033,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0008",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2279,9 +2053,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0009",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2301,9 +2073,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0010",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2323,9 +2093,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2345,9 +2113,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0012",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2367,9 +2133,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2389,9 +2153,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2411,9 +2173,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0015",
             "reference_id": "law:공직자의이해충돌방지법#JO0015",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -2445,9 +2205,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2467,9 +2225,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2489,9 +2245,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2511,9 +2265,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#JO0005",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2533,9 +2285,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2555,9 +2305,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#JO0006",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2577,9 +2325,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2599,9 +2345,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2621,9 +2365,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2643,9 +2385,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#JO0013",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2665,9 +2405,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2687,9 +2425,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0016",
             "reference_id": "law:공직자의이해충돌방지법#JO0022",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -2721,9 +2457,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0017",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2743,9 +2477,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0017",
             "reference_id": "law:공직자의이해충돌방지법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -2764,18 +2496,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350569",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978917",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0017",
             "target_unit": "BJ0015",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0015",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지15_「공직자의 이해충돌 방지법」 위반행위 신고서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -2794,18 +2521,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350569",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978917",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0017",
             "target_unit": "BJ0015",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0015",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지15_「공직자의 이해충돌 방지법」 위반행위 신고서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -2837,9 +2559,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0018",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2859,9 +2579,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0018",
             "reference_id": "law:공직자의이해충돌방지법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2881,9 +2599,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0018",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2903,9 +2619,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0018",
             "reference_id": "law:공직자의이해충돌방지법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -2924,18 +2638,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350573",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978921",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0018",
             "target_unit": "BJ0016",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0016",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지16_「공직자의 이해충돌 방지법」 위반행위 조사 결과 통보서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -2946,7 +2655,7 @@
         "article_title": "이첩ㆍ송부의 처리",
         "chapter": "",
         "chapter_path": "",
-        "content": "제19조(이첩ㆍ송부의 처리) 이해충돌방지담당관은 법 제19조제2항에 따라 국민권익위원회로부터 이첩 또는 송부 받은 경우 법 제19조제4항에 따라 조사등을 마친 날부터 10일 이내에 그 결과를 신고자(신고자가 신분공개에 동의하지 아니하여 신고자의 인적사항을 제외하고 신고를 이첩 또는 송부받은 경우는 제외한다. 이하 같다) 및 국민권익위원회에 [별지 제16호서식]에 따른 서면으로 통보해야 한다. <개정 2024. 10. 10.>[제14조에서 이동 <2024. 10. 10.>]",
+        "content": "제19조(이첩ㆍ송부의 처리) 이해충돌방지담당관은 법 제19조제2항에 따라 국민권익위원회로부터 이첩 또는 송부 받은 경우 법 제19조제4항에 따라 조사등을 마친 날부터 10일 이내에 그 결과를 신고자(신고자가 신분공개에 동의하지 아니하여 신고자의 인적사항을 제외하고 신고를 이첩 또는 송부받은 경우는 제외한다. 이하 같다.) 및 국민권익위원회에 [별지 제16호서식]에 따른 서면으로 통보해야 한다. <개정 2024. 10. 10.>[제14조에서 이동 <2024. 10. 10.>]",
         "enforcement_date": "",
         "relations": [
           {
@@ -2967,9 +2676,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0019",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -2989,9 +2696,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0019",
             "reference_id": "law:공직자의이해충돌방지법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3011,9 +2716,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0019",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3033,9 +2736,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0019",
             "reference_id": "law:공직자의이해충돌방지법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -3054,18 +2755,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350573",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978921",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0019",
             "target_unit": "BJ0016",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0016",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지16_「공직자의 이해충돌 방지법」 위반행위 조사 결과 통보서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -3097,9 +2793,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0020",
             "reference_id": "law:공직자의이해충돌방지법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -3119,9 +2813,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0020",
             "reference_id": "law:공직자의이해충돌방지법시행령#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -3141,9 +2833,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0020",
             "reference_id": "law:공직자의이해충돌방지법#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3163,9 +2853,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0020",
             "reference_id": "law:공직자의이해충돌방지법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -3184,18 +2872,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350577",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978927",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0020",
             "target_unit": "BJ0017",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0017",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지17_「공직자의 이해충돌 방지법」 위반행위 신고 종결처리 통보서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -3227,9 +2910,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0021",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3249,9 +2930,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0021",
             "reference_id": "law:공직자의이해충돌방지법#JO0019",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -3270,18 +2949,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350581",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978931",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0021",
             "target_unit": "BJ0018",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0018",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지18_「공직자의 이해충돌 방지법」 위반행위 신고 처리결과에 대한 이의신청서.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -3313,9 +2987,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0022",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3335,9 +3007,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0022",
             "reference_id": "law:공직자의이해충돌방지법#JO0024",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -3368,18 +3038,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350585",
+            "target_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978935",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0023",
             "target_unit": "BJ0019",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BJ0019",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별지/별지19_「공직자의 이해충돌 방지법」 관련 상담기록부.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -3411,9 +3076,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0024",
             "reference_id": "law:공직자의이해충돌방지법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -3433,9 +3096,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0024",
             "reference_id": "law:공직자의이해충돌방지법시행령#JO0032",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_git_path": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/시행령/공직자의 이해충돌 방지법 시행령.json"
           },
           {
             "relation_type": "citation",
@@ -3455,9 +3116,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0024",
             "reference_id": "law:공직자의이해충돌방지법#JO0016",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           }
         ],
         "images": [],
@@ -3489,9 +3148,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0025",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3511,9 +3168,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0025",
             "reference_id": "law:공직자의이해충돌방지법#JO0026",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "appendix_ref",
@@ -3532,18 +3187,13 @@
             "appendix_found": true,
             "target_mst": "",
             "source_admrul_seq": "2134199",
-            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2200000135993&bylNo=0001&bylBrNo=00",
+            "target_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2200000163301&bylNo=0001&bylBrNo=00",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0025",
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json",
-            "target_git_file_path": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/별표/별표1_이해충돌방지법 위반 징계양정기준(제25조 관련).hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "pi",
-            "target_doc_kind": "공단정관"
+            "target_git_path_guess": "한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침/한국국제보건의료재단 공직자의 이해충돌 방지제도 운영지침.json"
           }
         ],
         "images": [],
@@ -3554,7 +3204,7 @@
         "article_title": "과태료",
         "chapter": "",
         "chapter_path": "",
-        "content": "제26조(과태료) 이사장은 법 제28조제4항에 따라 법 제28조제1항부터 제3항까지의 과태료 부과 대상자에 대하여는 그 위반 사실을 「비송사건절차법」 에 따른 과태료재판 관할법원에 통보하여야 한다.[본조신설 2024. 10. 10.]",
+        "content": "제26조(과태료) 이사장은 법 제28조제4항에 따라 법 제28조제1항부터 제3항까지의 과태료 부과 대상자에 대하여는 그 위반 사실을 「비송사건절차법」에 따른 과태료재판 관할법원에 통보하여야 한다.[본조신설 2024. 10. 10.]",
         "enforcement_date": "",
         "relations": [
           {
@@ -3575,9 +3225,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0026",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3597,9 +3245,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0026",
             "reference_id": "law:공직자의이해충돌방지법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3619,9 +3265,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0026",
             "reference_id": "law:공직자의이해충돌방지법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3641,9 +3285,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0026",
             "reference_id": "law:공직자의이해충돌방지법#JO0028",
             "target_repo": "LAW",
-            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_git_path": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "공직자의 이해충돌 방지법/법률/공직자의 이해충돌 방지법.json"
           },
           {
             "relation_type": "citation",
@@ -3663,9 +3305,7 @@
             "source_provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#JO0026",
             "reference_id": "law:비송사건절차법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "비송사건절차법/법률/비송사건절차법.json",
-            "target_git_path": "비송사건절차법/법률/비송사건절차법.json",
-            "target_source_repository": "LAW"
+            "target_git_path_guess": "비송사건절차법/법률/비송사건절차법.json"
           }
         ],
         "images": [],
@@ -3680,10 +3320,10 @@
       "content": "부칙 <제2022-4호, 2022.04.26.>이 한국국제보건의료재단 공직자 이해충돌 방지제도 운영지침은 2022년 5월 19일부터 시행한다.",
       "provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000135993",
+      "source_mst": "2200000163301",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20241010"
+      "version_enforcement_date": "20260625"
     },
     {
       "promulgation_date": "20241010",
@@ -3691,10 +3331,21 @@
       "content": "부칙 <제2024-05호, 2024.10.10.>이 지침은 이사장의 결재를 받은 날부터 시행한다.",
       "provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000135993",
+      "source_mst": "2200000163301",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20241010"
+      "version_enforcement_date": "20260625"
+    },
+    {
+      "promulgation_date": "20260625",
+      "promulgation_no": "2026-12",
+      "content": "부칙 <제2026-12호, 2026.06.25.>이 지침은 이사장의 결재를 받은 날부터 시행한다.",
+      "provision_id": "SchlPubRul:한국국제보건의료재단공직자의이해충돌방지제도운영지침#ADDENDUM",
+      "is_future": false,
+      "source_mst": "2200000163301",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20260625"
     }
   ],
   "appendices": [
@@ -3706,12 +3357,12 @@
       "enforcement_date": "",
       "content": "",
       "is_file_only": true,
-      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2200000135993&bylNo=0001&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350493",
+      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2200000163301&bylNo=0001&bylBrNo=00",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978839",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350493",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978839",
           "name": "",
           "file_store_url": ""
         }
@@ -3732,11 +3383,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350497",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978845",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350497",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978845",
           "name": "",
           "file_store_url": ""
         }
@@ -3757,11 +3408,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350503",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978851",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350503",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978851",
           "name": "",
           "file_store_url": ""
         }
@@ -3782,11 +3433,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350509",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978857",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350509",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978857",
           "name": "",
           "file_store_url": ""
         }
@@ -3807,11 +3458,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350513",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978861",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350513",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978861",
           "name": "",
           "file_store_url": ""
         }
@@ -3832,11 +3483,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350519",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978867",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350519",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978867",
           "name": "",
           "file_store_url": ""
         }
@@ -3857,11 +3508,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350525",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978873",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350525",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978873",
           "name": "",
           "file_store_url": ""
         }
@@ -3882,11 +3533,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350531",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978879",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350531",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978879",
           "name": "",
           "file_store_url": ""
         }
@@ -3907,11 +3558,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350537",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978885",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350537",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978885",
           "name": "",
           "file_store_url": ""
         }
@@ -3932,11 +3583,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350541",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978889",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350541",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978889",
           "name": "",
           "file_store_url": ""
         }
@@ -3957,11 +3608,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350547",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978895",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350547",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978895",
           "name": "",
           "file_store_url": ""
         }
@@ -3982,11 +3633,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350553",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978901",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350553",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978901",
           "name": "",
           "file_store_url": ""
         }
@@ -4007,11 +3658,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350557",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978905",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350557",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978905",
           "name": "",
           "file_store_url": ""
         }
@@ -4032,11 +3683,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350561",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978909",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350561",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978909",
           "name": "",
           "file_store_url": ""
         }
@@ -4057,11 +3708,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350565",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978913",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350565",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978913",
           "name": "",
           "file_store_url": ""
         }
@@ -4082,11 +3733,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350569",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978917",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350569",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978917",
           "name": "",
           "file_store_url": ""
         }
@@ -4107,11 +3758,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350573",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978921",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350573",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978921",
           "name": "",
           "file_store_url": ""
         }
@@ -4132,11 +3783,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350577",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978927",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350577",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978927",
           "name": "",
           "file_store_url": ""
         }
@@ -4157,11 +3808,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350581",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978931",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350581",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978931",
           "name": "",
           "file_store_url": ""
         }
@@ -4182,11 +3833,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350585",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978935",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166350585",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172978935",
           "name": "",
           "file_store_url": ""
         }
@@ -4217,7 +3868,7 @@
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
-    "addenda_count": 2,
+    "addenda_count": 3,
     "appendices_count": 20,
     "attachments_count": 0
   },
