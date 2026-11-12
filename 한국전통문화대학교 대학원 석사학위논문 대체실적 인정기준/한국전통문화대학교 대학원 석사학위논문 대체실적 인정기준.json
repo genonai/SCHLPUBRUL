@@ -7,11 +7,11 @@
   "doc_target": "school",
   "doc_kind": "학칙",
   "adm_uid": "school:2140073",
-  "promulgation_no": "18",
-  "promulgation_date": "20251119",
-  "enforcement_date": "20251119",
-  "revision_date": "20251119",
-  "revision_type": "제정",
+  "promulgation_no": "23",
+  "promulgation_date": "20261112",
+  "enforcement_date": "20261112",
+  "revision_date": "20261112",
+  "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
     "현행여부": "Y",
@@ -19,18 +19,18 @@
     "담당자명": "김민경",
     "행정규칙종류코드": "B0028",
     "행정규칙명": "한국전통문화대학교 대학원 석사학위논문 대체실적 인정기준",
-    "발령일자": "20251119",
+    "발령일자": "20261112",
     "행정규칙종류": "학교지침",
-    "제개정구분코드": "200401",
+    "제개정구분코드": "200403",
     "조문형식여부": "Y",
     "소관부처명": "국가유산청 한국전통문화대학교",
     "전화번호": "0418307173",
-    "제개정구분명": "제정",
+    "제개정구분명": "일부개정",
     "소관부처코드": "1833112",
-    "생성일자": "20260401",
+    "생성일자": "20261202",
     "행정규칙ID": "2140073",
     "담당부서기관코드": "",
-    "발령번호": "18",
+    "발령번호": "23",
     "행정규칙일련번호": "2200000150015"
   },
   "amendment_text": "",
@@ -83,8 +83,19 @@
       "is_future": false,
       "source_mst": "2200000150015",
       "source_version_uid": "",
-      "source_revision_type": "제정",
-      "version_enforcement_date": "20251119"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261112"
+    },
+    {
+      "promulgation_date": "20261112",
+      "promulgation_no": "00023",
+      "content": "부칙 <제23호,2026.11.12>제1조 (시행일) 이 지침은 2027년 3월 1일부터 시행한다.",
+      "provision_id": "SchlPubRul:한국전통문화대학교대학원석사학위논문대체실적인정기준#ADDENDUM",
+      "is_future": false,
+      "source_mst": "2200000150015",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261112"
     }
   ],
   "appendices": [
@@ -97,11 +108,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163011147",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172172827",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163011147",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172172827",
           "name": "",
           "file_store_url": ""
         }
@@ -125,7 +136,7 @@
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
-    "addenda_count": 1,
+    "addenda_count": 2,
     "appendices_count": 1,
     "attachments_count": 0
   },
