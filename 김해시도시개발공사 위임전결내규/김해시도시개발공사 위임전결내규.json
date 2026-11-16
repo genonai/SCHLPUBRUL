@@ -1,16 +1,16 @@
 {
   "law_id": "2111185",
-  "mst": "2200000154231",
+  "mst": "2200000162611",
   "law_name": "김해시도시개발공사 위임전결내규",
   "law_abbr": "",
   "law_type": "공단규정",
   "doc_target": "public",
   "doc_kind": "공공기관",
   "adm_uid": "public:2111185",
-  "promulgation_no": "145",
-  "promulgation_date": "20260319",
-  "enforcement_date": "20260319",
-  "revision_date": "20260319",
+  "promulgation_no": "155",
+  "promulgation_date": "20261116",
+  "enforcement_date": "20261116",
+  "revision_date": "20261116",
   "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
@@ -19,7 +19,7 @@
     "담당자명": "이동진",
     "행정규칙종류코드": "B0029",
     "행정규칙명": "김해시도시개발공사 위임전결내규",
-    "발령일자": "20260319",
+    "발령일자": "20261116",
     "행정규칙종류": "공단규정",
     "제개정구분코드": "200403",
     "조문형식여부": "Y",
@@ -27,14 +27,14 @@
     "전화번호": "055-320-0425",
     "제개정구분명": "일부개정",
     "소관부처코드": "B553357",
-    "생성일자": "20260407",
+    "생성일자": "20261201",
     "행정규칙ID": "2111185",
-    "담당부서기관코드": "",
-    "발령번호": "145",
-    "행정규칙일련번호": "2200000154231"
+    "담당부서기관코드": "B553357",
+    "발령번호": "155",
+    "행정규칙일련번호": "2200000162611"
   },
-  "amendment_text": "「위임전결 내규」일부개정규정안\n「위임전결내규」 일부를 다음과 같이 개정한다.\n제5조(전결 대상업무) 제1항 중 [별표4]를 “별지”와 같이 한다.\n부  칙\n이 내규는 확정일부터 시행한다.",
-  "revision_reason": "［일부개정］\n1. 제안이유\n○ 정보공개 업무가 기획경영팀 업무로 지정되어 이중 문서생산 등 업무처리의 비효율 발생\n○ 정보공개 및 민원 담당 부서가 답변서 작성 및 시스템 등록까지 체계적이고 일원화된 행정서비스 제공\n○ 위임전결내규 일부개정을 통해 정보공개 업무를 처리부서 중심으로 조정할 필요가 있음\n○ 부서장 복무 및 출장 승인권을 부장에서 본부장으로 현행화\n2. 주요내용\n○ 전결사항 명칭 정비\n- 기존“민원에 관한 사항”을 “민원 및 정보공개에 관한 사항”으로 개정\n- 민원 업무와 성격이 유사한 정보공개 업무를 통합하여 전결 사항에 반영\n○ 정보공개 관리업무 신설\n- 기획경영팀 소관 사무에 정보공개 종합관리 업무 신설\n- 정보공개 종합평가 보고(신설), 정보공개 연차보고서 작성(신설)\n○ 접수 대장관리 업무 조정\n- 기존 기획경영팀 소관 사무였던 민원접수 대장관리 업무를 공통 사무로 조정\n- 민원 및 정보공개 업무를 전부서 공통 사무로 변경\n○ 조직관리 책임성 강화\n- 부서장 복무 및 출장 승인 권한을 본부장 부여로 책임경영 강화",
+  "amendment_text": "위임전결내규 일부개정내규안\n위임전결내규 일부를 다음과 같이 개정한다.\n제5조(전결 대상업무)을 다음과 같이 한다.\n제1항에“별표”를 “별지”와 같이 한다.",
+  "revision_reason": "［일부개정］\n1. 제안이유\n? 「직제규정」 개정에 따른 관련 위임전결 사항의 팀 명칭 정비\n2. 주요내용\n?  [별표] 위임전결사항의 팀 명칭 변경",
   "body": {
     "format": "articles",
     "article_count": 11,
@@ -63,14 +63,9 @@
             "target_url": "https://www.law.go.kr/법령/사무관리규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#JO0001",
-            "reference_id": "SchlPubRul:사무관리규정#DOC",
+            "reference_id": "law:사무관리규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "사무관리규정/법률/사무관리규정.json",
-            "target_git_path": "사무관리규정/public_2139481/사무관리규정.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관",
-            "target_candidates": 3
+            "target_git_path_guess": "사무관리규정/법률/사무관리규정.json"
           },
           {
             "relation_type": "citation",
@@ -88,14 +83,9 @@
             "target_url": "https://www.law.go.kr/법령/사무관리규정/제17조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#JO0001",
-            "reference_id": "SchlPubRul:사무관리규정#JO0017",
+            "reference_id": "law:사무관리규정#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "사무관리규정/법률/사무관리규정.json",
-            "target_git_path": "사무관리규정/public_2139481/사무관리규정.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관",
-            "target_candidates": 3
+            "target_git_path_guess": "사무관리규정/법률/사무관리규정.json"
           }
         ],
         "images": [],
@@ -128,7 +118,7 @@
         "article_title": "사무배분의 원칙",
         "chapter": "",
         "chapter_path": "",
-        "content": "제4조(사무배분의 원칙) 사장, 상임이사(본부장), 부장, 부서장의 일반적인 사무배분의 원칙은 다음과 같다. <개정 2024.04.08.>① 사장의 결재사항1. 공사의 존립 및 운영에 관한 기본목표의 설정2. 주요시책·사업의 기본방향 결정3. 주요업무계획의 조정4. 시 등 감독기관에 대한 주요 의사결정 등5. 주요업무계획의 입안·수립6. 주요사업의 합법성 검토② 상임이사(본부장)의 전결사항1. 총괄계획의 수립 및 집행2. 장기적인 목표·방침 수립 및 진행사항 감독3. 부장의 업무수행에 필요한 조정·감독4. 부별 주요업무 및 기본계획 결정5. 장기적인 목표방침에 대한 세부계획의 수립③ 부장의 전결사항1. 사업·업무별 총괄계획에 따른 구체적 세부계획의 수립 및 집행2. 장기적인 목표·방침에 따른 세부목표 수립 및 추진3. 부서장의 업무수행에 필요한 조정·감독4. 부서별 주요업무 및 기본계획의 결정④ 부서장의 전결사항1. 정책 및 기본방침에 따른 집행2. 부서별 주요업무 및 기본계획 결정3. 소관업무의 진도 파악4. 소관업무에 관련된 자료의 수집·조사·연구5. 법령이나 규정에 의한 신고 접수·처리",
+        "content": "제4조(사무배분의 원칙) 사장, 상임이사(본부장), 부장, 부서장의 일반적인 사무배분의 원칙은 다음과 같다. <개정 2024.04.08.>① 사장의 결재사항1. 공사의 존립 및 운영에 관한 기본목표의 설정2. 주요시책ㆍ사업의 기본방향 결정3. 주요업무계획의 조정4. 시 등 감독기관에 대한 주요 의사결정 등5. 주요업무계획의 입안ㆍ수립6. 주요사업의 합법성 검토② 상임이사(본부장)의 전결사항1. 총괄계획의 수립 및 집행2. 장기적인 목표ㆍ방침 수립 및 진행사항 감독3. 부장의 업무수행에 필요한 조정ㆍ감독4. 부별 주요업무 및 기본계획 결정5. 장기적인 목표방침에 대한 세부계획의 수립③ 부장의 전결사항1. 사업ㆍ업무별 총괄계획에 따른 구체적 세부계획의 수립 및 집행2. 장기적인 목표ㆍ방침에 따른 세부목표 수립 및 추진3. 부서장의 업무수행에 필요한 조정ㆍ감독4. 부서별 주요업무 및 기본계획의 결정④ 부서장의 전결사항1. 정책 및 기본방침에 따른 집행2. 부서별 주요업무 및 기본계획 결정3. 소관업무의 진도 파악4. 소관업무에 관련된 자료의 수집ㆍ조사ㆍ연구5. 법령이나 규정에 의한 신고 접수ㆍ처리",
         "enforcement_date": "",
         "relations": [],
         "images": [],
@@ -160,11 +150,7 @@
             "source_provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#JO0005",
             "reference_id": "SchlPubRul:김해시도시개발공사위임전결내규#JO0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "김해시도시개발공사 위임전결내규/김해시도시개발공사 위임전결내규.json",
-            "target_git_path": "김해시도시개발공사 위임전결내규/김해시도시개발공사 위임전결내규.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관"
+            "target_git_path_guess": "김해시도시개발공사 위임전결내규/김해시도시개발공사 위임전결내규.json"
           }
         ],
         "images": [],
@@ -197,7 +183,7 @@
         "article_title": "전결사항의 보고 등",
         "chapter": "",
         "chapter_path": "",
-        "content": "제8조(전결사항의 보고 등) ① 전결하는 사항 중 특히 중요하다고 인정되는 다음 각 호의 사항은 사장에게 보고하여야 한다.1. 각종 계획과 대외적으로 발표되는 통계 등2. 다수인 관련민원(진정·탄원·소원 등)3. 기타주민의 권리·의무를 직접적인 영향을 미치는 사항② 전결처리 사항이라도 구체적인 사안에 따라 특히 중요하고 이례적이라고 판단되는 경우에는 차상급자에게 사전 또는 사후에 보고하여야 한다.",
+        "content": "제8조(전결사항의 보고 등) ① 전결하는 사항 중 특히 중요하다고 인정되는 다음 각 호의 사항은 사장에게 보고하여야 한다.1. 각종 계획과 대외적으로 발표되는 통계 등2. 다수인 관련민원(진정ㆍ탄원ㆍ소원 등)3. 기타주민의 권리ㆍ의무를 직접적인 영향을 미치는 사항② 전결처리 사항이라도 구체적인 사안에 따라 특히 중요하고 이례적이라고 판단되는 경우에는 차상급자에게 사전 또는 사후에 보고하여야 한다.",
         "enforcement_date": "",
         "relations": [],
         "images": [],
@@ -245,10 +231,10 @@
       "content": "부칙 <제10호, 2014.6.2>제1조 (시행일) 이 내규는 확정일부터 시행하되, 2014년 4월 29일부터 적용한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20150707",
@@ -256,10 +242,10 @@
       "content": "부칙 <제34호,2015.7.7>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20151012",
@@ -267,10 +253,10 @@
       "content": "부칙 <제42호,2015.10.12>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20160129",
@@ -278,10 +264,10 @@
       "content": "부칙 <제45호,2016.1.29>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20160620",
@@ -289,10 +275,10 @@
       "content": "부칙 <제50호,2016.6.20>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20170131",
@@ -300,10 +286,10 @@
       "content": "부칙 <제51호,2017.1.31>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20170518",
@@ -311,10 +297,10 @@
       "content": "부칙 <제56호, 2017.5.18>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20171228",
@@ -322,10 +308,10 @@
       "content": "부칙 <제60호,2017.12.28>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20180723",
@@ -333,10 +319,10 @@
       "content": "부칙 <제67호,2018.7.23>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20181224",
@@ -344,10 +330,10 @@
       "content": "부칙 <제68호,2018.12.24>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20190314",
@@ -355,10 +341,10 @@
       "content": "부칙 <제70호,2019.3.14>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20190724",
@@ -366,10 +352,10 @@
       "content": "부칙 <제75호,2019.7.24>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20210323",
@@ -377,10 +363,10 @@
       "content": "부칙 <제90호,2021.3.23>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20210618",
@@ -388,10 +374,10 @@
       "content": "부칙 <제97호,2021.6.18>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20221124",
@@ -399,10 +385,10 @@
       "content": "부칙 <제110호, 2022.11.24.>이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20230223",
@@ -410,10 +396,10 @@
       "content": "부칙 <제112호,2023.02.23.>이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20231229",
@@ -421,10 +407,10 @@
       "content": "부칙 <제118호,2023.12.29.>이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20240408",
@@ -432,10 +418,10 @@
       "content": "부칙 <제122호,2024.4.8.>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20240626",
@@ -443,10 +429,10 @@
       "content": "부칙 <제125호,2024.6.26.>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20241206",
@@ -454,10 +440,10 @@
       "content": "부칙 <제133호,2024.12.6>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20250919",
@@ -465,10 +451,10 @@
       "content": "부칙 <제138호,2025.9.19>제1조 (시행일) 이 내규는 제60회 사규심의위원회 의안번호 제1호 “직제규정 일부개정 규정안”승인일로부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20251226",
@@ -476,10 +462,10 @@
       "content": "부칙 <제143호,2025.12.26>제1조 (시행일) 이 내규는 제62회 사규심의위원회 의안번호 제2호 \"직제규정 일부개정규정안\" 승인일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
     },
     {
       "promulgation_date": "20260319",
@@ -487,10 +473,21 @@
       "content": "부칙 <제145호,2026.3.19>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
       "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
       "is_future": false,
-      "source_mst": "2200000154231",
+      "source_mst": "2200000162611",
       "source_version_uid": "",
       "source_revision_type": "일부개정",
-      "version_enforcement_date": "20260319"
+      "version_enforcement_date": "20261116"
+    },
+    {
+      "promulgation_date": "20261116",
+      "promulgation_no": "00154",
+      "content": "부칙 <제154호,2026.11.16>제1조 (시행일) 이 내규는 확정일부터 시행한다.",
+      "provision_id": "SchlPubRul:김해시도시개발공사위임전결내규#ADDENDUM",
+      "is_future": false,
+      "source_mst": "2200000162611",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261116"
     }
   ],
   "appendices": [
@@ -502,12 +499,12 @@
       "enforcement_date": "",
       "content": "",
       "is_file_only": true,
-      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2200000154231&bylNo=0001&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163132749",
+      "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2200000162611&bylNo=0001&bylBrNo=00",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172119413",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=163132749",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=172119413",
           "name": "",
           "file_store_url": ""
         }
@@ -537,7 +534,7 @@
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
-    "addenda_count": 23,
+    "addenda_count": 24,
     "appendices_count": 1,
     "attachments_count": 0
   },
