@@ -307905,13 +307905,13 @@
   "version_signature": "d7d3c24cdd75bda514bc47ccadde2f6c5de3fd3a04cda2d3fa6b74cff5e9e320"
  },
  "admrul:school:2141671": {
-  "attempt_run": "01a22dce-4e8",
-  "attempts": 1,
+  "attempt_run": "01a22ddc-aba",
+  "attempts": 0,
   "body_stats": {
    "articles": 7,
    "chars": 1735
   },
-  "collected_signature": null,
+  "collected_signature": "2fe944bd097eec410ac2d54575387d964bfd2604a99f23ea4c09f709278c1883",
   "content_hash": "29ac38e089c48d509674b18971b85d5dfe5e04a54e97ee7f502d46f10832aec8",
   "detail_link": "/DRF/lawService.do?OC=test&target=school&ID=2200000162601&type=HTML&mobileYn=",
   "doc_domain": "admrul",
@@ -307920,10 +307920,10 @@
   "doc_type": "학교지침",
   "emitted_signature": "13687f579761b0f9fed215729ed56bf4116be4f938bd23f825db1e3b90f9187c",
   "enforcement_date": "20240702",
-  "export_pending": true,
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2026-11-30T18:53:47.910814+00:00",
-  "last_collected_at": "2026-11-30T18:53:51.574880+00:00",
+  "last_checked_at": "2026-11-30T19:09:26.716850+00:00",
+  "last_collected_at": "2026-11-30T19:09:28.299580+00:00",
   "last_error": "git update-index 실패(rc=128) /workspace/law_ai/data/SCHLPUBRUL :: 인천대학교 필독교양도서 운영 지침/school_2141671/별표/별표1_별표 1 마일리지별 인센티브.hwp — fatal: Unable to mark file 인천대학교 필독교양도서 운영 지침/school_2141671/별표/별표1_별표 1 마일리지별 인센티브.hwp",
   "last_git_error": "git update-index 실패(rc=128) /workspace/law_ai/data/SCHLPUBRUL :: 인천대학교 필독교양도서 운영 지침/school_2141671/별표/별표1_별표 1 마일리지별 인센티브.hwp — fatal: Unable to mark file 인천대학교 필독교양도서 운영 지침/school_2141671/별표/별표1_별표 1 마일리지별 인센티브.hwp",
   "last_git_error_at": "2026-11-30T18:57:03.847973+00:00",
@@ -307935,7 +307935,7 @@
   "prev_name": null,
   "promulgation_date": "20240702",
   "sanity_hold": null,
-  "status": "failed",
+  "status": "done",
   "version_count": 1,
   "version_signature": "2fe944bd097eec410ac2d54575387d964bfd2604a99f23ea4c09f709278c1883"
  },
