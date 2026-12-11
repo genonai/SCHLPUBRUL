@@ -2082,7 +2082,7 @@
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(서울대학교치과병원)안전보건관리규정#JO0048",
             "target_unit": "BJ0030",
-            "reference_id": "law:산업안전보건법시행규칙#FORM0030",
+            "reference_id": "law:산업안전보건법시행규칙#BJ0030",
             "target_repo": "LAW",
             "target_git_path_guess": "산업안전보건법/시행규칙/산업안전보건법 시행규칙.json",
             "target_git_path": "산업안전보건법/시행규칙/산업안전보건법 시행규칙.json",
@@ -2515,5 +2515,7 @@
   "future_enforcement_dates": [],
   "has_future": false,
   "version_count": 1,
-  "git_path": "(서울대학교치과병원) 안전보건관리 규정/(서울대학교치과병원) 안전보건관리 규정.json"
+  "git_path": "(서울대학교치과병원) 안전보건관리 규정/(서울대학교치과병원) 안전보건관리 규정.json",
+  "repealed": true,
+  "repealed_at": "20261212"
 }
