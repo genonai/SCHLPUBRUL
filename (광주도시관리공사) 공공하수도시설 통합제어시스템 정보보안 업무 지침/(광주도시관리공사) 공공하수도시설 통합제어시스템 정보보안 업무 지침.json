@@ -65,7 +65,9 @@
             "source_provision_id": "SchlPubRul:(광주도시관리공사)공공하수도시설통합제어시스템정보보안업무지침#JO0001",
             "reference_id": "law:전자정부법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전자정부법/법률/전자정부법.json"
+            "target_git_path_guess": "전자정부법/법률/전자정부법.json",
+            "target_git_path": "전자정부법/법률/전자정부법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -85,7 +87,11 @@
             "source_provision_id": "SchlPubRul:(광주도시관리공사)공공하수도시설통합제어시스템정보보안업무지침#JO0001",
             "reference_id": "admrul:국가사이버안전관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국가사이버안전 관리규정/국가사이버안전 관리규정.json"
+            "target_git_path_guess": "국가사이버안전 관리규정/국가사이버안전 관리규정.json",
+            "target_git_path": "국가사이버안전관리규정/국가사이버안전관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -105,7 +111,9 @@
             "source_provision_id": "SchlPubRul:(광주도시관리공사)공공하수도시설통합제어시스템정보보안업무지침#JO0001",
             "reference_id": "law:정보통신기반보호법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "정보통신기반보호법/법률/정보통신기반보호법.json"
+            "target_git_path_guess": "정보통신기반보호법/법률/정보통신기반보호법.json",
+            "target_git_path": "정보통신기반 보호법/법률/정보통신기반 보호법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -125,7 +133,11 @@
             "source_provision_id": "SchlPubRul:(광주도시관리공사)공공하수도시설통합제어시스템정보보안업무지침#JO0001",
             "reference_id": "admrul:국가사이버안전관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "국가사이버안전 관리규정/국가사이버안전 관리규정.json"
+            "target_git_path_guess": "국가사이버안전 관리규정/국가사이버안전 관리규정.json",
+            "target_git_path": "국가사이버안전관리규정/국가사이버안전관리규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -168,7 +180,9 @@
             "source_provision_id": "SchlPubRul:(광주도시관리공사)공공하수도시설통합제어시스템정보보안업무지침#JO0003",
             "reference_id": "law:전기통신기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "전기통신기본법/법률/전기통신기본법.json"
+            "target_git_path_guess": "전기통신기본법/법률/전기통신기본법.json",
+            "target_git_path": "전기통신기본법/법률/전기통신기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -188,7 +202,9 @@
             "source_provision_id": "SchlPubRul:(광주도시관리공사)공공하수도시설통합제어시스템정보보안업무지침#JO0003",
             "reference_id": "law:전기통신기본법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "전기통신기본법/법률/전기통신기본법.json"
+            "target_git_path_guess": "전기통신기본법/법률/전기통신기본법.json",
+            "target_git_path": "전기통신기본법/법률/전기통신기본법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
