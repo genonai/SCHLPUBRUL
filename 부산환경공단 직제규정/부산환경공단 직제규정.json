@@ -7,11 +7,11 @@
   "doc_target": "public",
   "doc_kind": "공공기관",
   "adm_uid": "public:2072187",
-  "promulgation_no": "9999",
-  "promulgation_date": "20261030",
-  "enforcement_date": "20261030",
-  "revision_date": "20261030",
-  "revision_type": "타법개정",
+  "promulgation_no": "제2026-30",
+  "promulgation_date": "20261223",
+  "enforcement_date": "20261223",
+  "revision_date": "20261223",
+  "revision_type": "일부개정",
   "is_current": true,
   "basic_info": {
     "현행여부": "Y",
@@ -19,18 +19,18 @@
     "담당자명": "김수량",
     "행정규칙종류코드": "B0029",
     "행정규칙명": "부산환경공단 직제규정",
-    "발령일자": "20261030",
+    "발령일자": "20261223",
     "행정규칙종류": "공단규정",
-    "제개정구분코드": "200409",
+    "제개정구분코드": "200403",
     "조문형식여부": "Y",
     "소관부처명": "부산환경공단",
     "전화번호": "051-760-3212",
-    "제개정구분명": "타법개정",
+    "제개정구분명": "일부개정",
     "소관부처코드": "B552625",
-    "생성일자": "20261101",
+    "생성일자": "20261229",
     "행정규칙ID": "2072187",
     "담당부서기관코드": "B552625",
-    "발령번호": "9999",
+    "발령번호": "제2026-30",
     "행정규칙일련번호": "2200000161343"
   },
   "amendment_text": "",
@@ -74,11 +74,7 @@
             "target_url": "https://www.law.go.kr/자치법규/부산환경공단설치조례",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단직제규정#JO0002",
-            "reference_id": "ordin:부산환경공단설치조례#DOC",
-            "target_git_path": "부산환경공단설치조례/부산환경공단설치조례.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관"
+            "reference_id": "ordin:부산환경공단설치조례#DOC"
           },
           {
             "relation_type": "citation",
@@ -96,30 +92,9 @@
             "target_url": "https://www.law.go.kr/학칙공단/정관",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단직제규정#JO0002",
-            "reference_id": "SchlPubRul:정관:public_2141291#DOC",
+            "reference_id": "SchlPubRul:정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "정관/정관.json",
-            "target_candidates": 2,
-            "target_candidate_paths": [
-              {
-                "git_path": "정관/public_2127995/정관.json",
-                "source_repository": "SCHLPUBRUL",
-                "provision_id": "SchlPubRul:정관:public_2127995#DOC",
-                "is_current": true,
-                "enforcement_date": "20230522"
-              },
-              {
-                "git_path": "정관/public_2141291/정관.json",
-                "source_repository": "SCHLPUBRUL",
-                "provision_id": "SchlPubRul:정관:public_2141291#DOC",
-                "is_current": true,
-                "enforcement_date": "20260428"
-              }
-            ],
-            "target_git_path": "정관/public_2141291/정관.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관"
+            "target_git_path_guess": "정관/정관.json"
           }
         ],
         "images": [],
@@ -174,7 +149,7 @@
         "article_title": "본부장",
         "chapter": "제2장 구 성 원",
         "chapter_path": "제2장 구 성 원",
-        "content": "제6조의2(본부장) ① 이사장을 보좌하기 위해 경영본부ㆍ물환경사업본부ㆍ안전자원본부를 둔다. 상임이사를 경영본부장과 물환경사업본부장에 보하며, 1급 직원 중에서 안전자원본부장을 보한다. <신설 2017. 6. 26.><개정 2019. 12. 19., 2022. 8. 1.>② 경영본부장은 경영전략처ㆍ행정지원처를, 물환경사업본부장은 물환경사업처ㆍ환경기술센터, 수영ㆍ강변사업단, 남부ㆍ녹산ㆍ기장ㆍ동부ㆍ중앙ㆍ영도ㆍ정관ㆍ서부ㆍ관로ㆍ하수자원ㆍ위생사업소를, 안전자원본부장은 안전관리처ㆍ자원사업처, 해운대ㆍ생곡사업단, 명지ㆍ에너지ㆍ대기환경사업소를 각각 관장한다.<신설 2017. 6. 26.><개정 2019. 1. 1., 2019. 12. 19., 2020. 12. 30., 2022. 1. 27., 2022. 8. 1., 2025. 6. 19.>③ 제2항에도 불구하고, 이사장의 지휘아래 경영본부장은 경영관리, 시민 환경교육ㆍ홍보 등에 관한 사무, 물환경사업본부장은 하수ㆍ분뇨처리 사업, 기술혁신ㆍ온실가스, 토목ㆍ건축물ㆍ구조물 유지관리 등에 관한 사무, 안전자원본부장은 안전ㆍ보건 및 시설안전, 소각ㆍ매립ㆍ집단에너지ㆍ음식물ㆍ도로재비산먼지저감ㆍ슬레이트처리지원ㆍ자원순환협력센터ㆍ부산광역시환경교육센터 등의 사업에 관한 사무에 관하여 지휘ㆍ감독할 수 있다.<신설 2017. 6. 26.><개정 2017. 10. 24., 2019. 1. 1., 2019. 12. 19., 2022. 8. 1., 2025. 6. 19.>",
+        "content": "제6조의2(본부장) ① 이사장을 보좌하기 위해 경영본부ㆍ물환경사업본부ㆍ안전자원본부를 둔다. 상임이사를 경영본부장과 물환경사업본부장에 보하며, 1급 직원 중에서 안전자원본부장을 보한다. <신설 2017. 6. 26.><개정 2019. 12. 19., 2022. 8. 1.>② 경영본부장은 AI경영전략처ㆍ행정지원처를, 물환경사업본부장은 물환경사업처ㆍ환경기술센터, 수영ㆍ강변사업단, 남부ㆍ녹산ㆍ기장ㆍ동부ㆍ중앙ㆍ영도ㆍ정관ㆍ서부ㆍ관로ㆍ하수자원ㆍ위생사업소를, 안전자원본부장은 안전관리처ㆍ자원사업처, 해운대ㆍ생곡사업단, 명지ㆍ에너지ㆍ대기환경사업소를 각각 관장한다.<신설 2017. 6. 26.><개정 2019. 1. 1., 2019. 12. 19., 2020. 12. 30., 2022. 1. 27., 2022. 8. 1., 2025. 6. 19.>③ 제2항에도 불구하고, 이사장의 지휘아래 경영본부장은 경영관리, 시민 환경교육ㆍ홍보 등에 관한 사무, 물환경사업본부장은 하수ㆍ분뇨처리 사업, 기술혁신ㆍ온실가스, 토목ㆍ건축물ㆍ구조물 유지관리 등에 관한 사무, 안전자원본부장은 안전ㆍ보건 및 시설안전, 소각ㆍ매립ㆍ집단에너지ㆍ음식물ㆍ도로재비산먼지저감ㆍ슬레이트처리지원ㆍ자원순환협력센터ㆍ부산광역시환경교육센터 등의 사업에 관한 사무에 관하여 지휘ㆍ감독할 수 있다.<신설 2017. 6. 26.><개정 2017. 10. 24., 2019. 1. 1., 2019. 12. 19., 2022. 8. 1., 2025. 6. 19.>",
         "enforcement_date": "",
         "relations": [],
         "images": [],
@@ -185,7 +160,7 @@
         "article_title": "비상임이사",
         "chapter": "제2장 구 성 원",
         "chapter_path": "제2장 구 성 원",
-        "content": "제7조(비상임이사) 공단의 비상임이사는 부산광역시의 재정관, 물정책국장으로 하고, 「정관」에서 정한 이사 정원 내에서 사외이사와 노동이사를 둔다.<개정 2003. 4. 25., 2019. 3. 19., 2022. 12. 15., 2026. 4. 2.><타규정개정 2020. 3. 31., 2021. 7. 21., 2022. 8. 18., 2024. 2. 26., 2026.10.30.>",
+        "content": "제7조(비상임이사) 공단의 비상임이사는 부산광역시의 재정관, 환경물정책실장으로 하고, 「정관」에서 정한 이사 정원 내에서 사외이사와 노동이사를 둔다.<개정 2003. 4. 25., 2019. 3. 19., 2022. 12. 15., 2026. 4. 2.><타규정개정 2020. 3. 31., 2021. 7. 21., 2022. 8. 18., 2024. 2. 26.>",
         "enforcement_date": "",
         "relations": [
           {
@@ -204,30 +179,9 @@
             "target_url": "https://www.law.go.kr/학칙공단/정관",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단직제규정#JO0007",
-            "reference_id": "SchlPubRul:정관:public_2141291#DOC",
+            "reference_id": "SchlPubRul:정관#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "정관/정관.json",
-            "target_candidates": 2,
-            "target_candidate_paths": [
-              {
-                "git_path": "정관/public_2127995/정관.json",
-                "source_repository": "SCHLPUBRUL",
-                "provision_id": "SchlPubRul:정관:public_2127995#DOC",
-                "is_current": true,
-                "enforcement_date": "20230522"
-              },
-              {
-                "git_path": "정관/public_2141291/정관.json",
-                "source_repository": "SCHLPUBRUL",
-                "provision_id": "SchlPubRul:정관:public_2141291#DOC",
-                "is_current": true,
-                "enforcement_date": "20260428"
-              }
-            ],
-            "target_git_path": "정관/public_2141291/정관.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관"
+            "target_git_path_guess": "정관/정관.json"
           }
         ],
         "images": [],
@@ -282,7 +236,7 @@
         "article_title": "기구",
         "chapter": "제3장 조 직",
         "chapter_path": "제3장 조 직",
-        "content": "제12조(기구) ① 공단은 본부조직으로 경영전략처, 행정지원처, 물환경사업처, 환경기술센터, 안전관리처, 자원사업처, 청렴감사실을, 사업단 조직으로 수영ㆍ강변ㆍ해운대ㆍ생곡사업단을, 사업소 조직으로 남부ㆍ녹산ㆍ기장ㆍ동부ㆍ중앙ㆍ영도ㆍ정관ㆍ서부ㆍ관로ㆍ하수자원ㆍ위생ㆍ명지ㆍ에너지ㆍ대기환경사업소를 각각 둔다.<개정 2001. 12. 1., 2003. 6. 1., 2004. 4. 16., 2004. 12. 30., 2005. 10. 28., 2006. 7. 26., 2009. 6. 5., 2009. 10. 13., 2012. 7. 27., 2013. 8. 1., 2014. 9. 19., 2016. 1. 1., 2017. 1. 1., 2017. 6. 26., 2019. 1. 1., 2019. 12. 19., 2020. 12. 30., 2022. 1. 27., 2022. 8. 1., 2025. 6. 19.>② 공단의 기구는 별표 1과 같다.<개정 2002. 11. 25., 2003. 6. 1., 2004. 4. 16., 2005. 10. 28., 2006. 7. 26., 2006. 8. 1., 2009. 6. 5., 2009. 10. 13., 2012. 7. 27., 2013. 08. 01., 2016. 1. 1., 2017. 1. 1., 2017. 10. 24., 2019. 1. 1., 2019. 12. 19., 2020. 12. 30., 2021. 10. 12., 2022. 1. 27., 2022. 8. 1., 2025. 6. 19.>",
+        "content": "제12조(기구) ① 공단은 본부조직으로 AI경영전략처, 행정지원처, 물환경사업처, 환경기술센터, 안전관리처, 자원사업처, 청렴감사실을, 사업단 조직으로 수영ㆍ강변ㆍ해운대ㆍ생곡사업단을, 사업소 조직으로 남부ㆍ녹산ㆍ기장ㆍ동부ㆍ중앙ㆍ영도ㆍ정관ㆍ서부ㆍ관로ㆍ하수자원ㆍ위생ㆍ명지ㆍ에너지ㆍ대기환경사업소를 각각 둔다.<개정 2001. 12. 1., 2003. 6. 1., 2004. 4. 16., 2004. 12. 30., 2005. 10. 28., 2006. 7. 26., 2009. 6. 5., 2009. 10. 13., 2012. 7. 27., 2013. 8. 1., 2014. 9. 19., 2016. 1. 1., 2017. 1. 1., 2017. 6. 26., 2019. 1. 1., 2019. 12. 19., 2020. 12. 30., 2022. 1. 27., 2022. 8. 1., 2025. 6. 19.>② 공단의 기구는 별표 1과 같다.<개정 2002. 11. 25., 2003. 6. 1., 2004. 4. 16., 2005. 10. 28., 2006. 7. 26., 2006. 8. 1., 2009. 6. 5., 2009. 10. 13., 2012. 7. 27., 2013. 08. 01., 2016. 1. 1., 2017. 1. 1., 2017. 10. 24., 2019. 1. 1., 2019. 12. 19., 2020. 12. 30., 2021. 10. 12., 2022. 1. 27., 2022. 8. 1., 2025. 6. 19.>",
         "enforcement_date": "",
         "relations": [
           {
@@ -308,12 +262,7 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:부산환경공단직제규정#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 직제규정/부산환경공단 직제규정.json",
-            "target_git_path": "부산환경공단 직제규정/부산환경공단 직제규정.json",
-            "target_git_file_path": "부산환경공단 직제규정/별표/별표1_기구표.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관"
+            "target_git_path_guess": "부산환경공단 직제규정/부산환경공단 직제규정.json"
           }
         ],
         "images": [],
@@ -345,11 +294,7 @@
             "source_provision_id": "SchlPubRul:부산환경공단직제규정#JO0013",
             "reference_id": "SchlPubRul:부산환경공단직제규정#JO0012",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 직제규정/부산환경공단 직제규정.json",
-            "target_git_path": "부산환경공단 직제규정/부산환경공단 직제규정.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관"
+            "target_git_path_guess": "부산환경공단 직제규정/부산환경공단 직제규정.json"
           }
         ],
         "images": [],
@@ -386,12 +331,7 @@
             "target_unit": "BYL0002",
             "reference_id": "SchlPubRul:부산환경공단직제규정#BYL0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 직제규정/부산환경공단 직제규정.json",
-            "target_git_path": "부산환경공단 직제규정/부산환경공단 직제규정.json",
-            "target_git_file_path": "부산환경공단 직제규정/별표/별표2_정원표.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관"
+            "target_git_path_guess": "부산환경공단 직제규정/부산환경공단 직제규정.json"
           }
         ],
         "images": [],
@@ -428,12 +368,7 @@
             "target_unit": "BYL0003",
             "reference_id": "SchlPubRul:부산환경공단직제규정#BYL0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 직제규정/부산환경공단 직제규정.json",
-            "target_git_path": "부산환경공단 직제규정/부산환경공단 직제규정.json",
-            "target_git_file_path": "부산환경공단 직제규정/별표/별표3_부서별 업무분장표.hwp",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관"
+            "target_git_path_guess": "부산환경공단 직제규정/부산환경공단 직제규정.json"
           },
           {
             "relation_type": "citation",
@@ -451,37 +386,9 @@
             "target_url": "https://www.law.go.kr/학칙공단/직제규정시행내규",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단직제규정#JO0015",
-            "reference_id": "SchlPubRul:직제규정시행내규:public_2128261#DOC",
+            "reference_id": "SchlPubRul:직제규정시행내규#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "직제규정시행내규/직제규정시행내규.json",
-            "target_candidates": 3,
-            "target_candidate_paths": [
-              {
-                "git_path": "직제규정 시행내규/public_2128261/직제규정 시행내규.json",
-                "source_repository": "SCHLPUBRUL",
-                "provision_id": "SchlPubRul:직제규정시행내규:public_2128261#DOC",
-                "is_current": true,
-                "enforcement_date": "20260922"
-              },
-              {
-                "git_path": "직제규정 시행내규/public_2141141/직제규정 시행내규.json",
-                "source_repository": "SCHLPUBRUL",
-                "provision_id": "SchlPubRul:직제규정시행내규:public_2141141#DOC",
-                "is_current": true,
-                "enforcement_date": "20260312"
-              },
-              {
-                "git_path": "직제규정시행내규/직제규정시행내규.json",
-                "source_repository": "SCHLPUBRUL",
-                "provision_id": "SchlPubRul:직제규정시행내규#DOC",
-                "is_current": true,
-                "enforcement_date": "20260818"
-              }
-            ],
-            "target_git_path": "직제규정 시행내규/public_2128261/직제규정 시행내규.json",
-            "target_source_repository": "SCHLPUBRUL",
-            "target_doc_target": "public",
-            "target_doc_kind": "공공기관"
+            "target_git_path_guess": "직제규정시행내규/직제규정시행내규.json"
           }
         ],
         "images": [],
@@ -542,8 +449,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20160101",
@@ -553,8 +460,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20160602",
@@ -564,8 +471,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20161031",
@@ -575,8 +482,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20170101",
@@ -586,8 +493,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20170323",
@@ -597,8 +504,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20170626",
@@ -608,8 +515,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20171024",
@@ -619,8 +526,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20171227",
@@ -630,8 +537,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20180701",
@@ -641,8 +548,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20180921",
@@ -652,8 +559,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20190101",
@@ -663,8 +570,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20190319",
@@ -674,8 +581,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20191219",
@@ -685,8 +592,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20191230",
@@ -696,8 +603,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20200331",
@@ -707,8 +614,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20201029",
@@ -718,8 +625,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20210101",
@@ -729,8 +636,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20210714",
@@ -740,8 +647,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20211012",
@@ -751,8 +658,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20220127",
@@ -762,8 +669,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20220405",
@@ -773,8 +680,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20220726",
@@ -784,8 +691,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20231012",
@@ -795,8 +702,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20240628",
@@ -806,8 +713,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20241101",
@@ -817,8 +724,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20250619",
@@ -828,8 +735,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20260402",
@@ -839,8 +746,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20260922",
@@ -850,8 +757,8 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     },
     {
       "promulgation_date": "20261030",
@@ -861,8 +768,19 @@
       "is_future": false,
       "source_mst": "2200000161343",
       "source_version_uid": "",
-      "source_revision_type": "타법개정",
-      "version_enforcement_date": "20261030"
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
+    },
+    {
+      "promulgation_date": "20261223",
+      "promulgation_no": "202630",
+      "content": "부칙 <제202630호,2026.12.23.>제1조(시행일) 이 규정은 2027년 1월 1일부터 시행한다.제2조(조직개편에 따른 소관사무에 관한 경과조치) 이 규정 시행 당시 종전의 부서장이 처리 중이던 사무는 이 규정에 따라 그 사무를 분장하는 부서장이 승계한다.제3조(다른 사규의 개정) ① 홈페이지운영내규 중 제3조제1항, 제7조제3항 및 제4항, 제9조, 제12조제1항, 제13조제2항, 제14조제1항의 “행정지원처장”을 각각 “AI경영전략처장”으로 하고, 제6조제3항의 “행정지원처”를 “AI경영전략처”로 하며, 제7조제1항제3호의 “경영전략처”를 “AI경영전략처”로 한다.② 고문변호사회계사및노무사운영내규 중 제5조제1호, 제3호 및 제4호의 “경영전략처”를 각각 “AI경영전략처”로 하고, 같은 조 제2호의 “경영전략처”를 “행정지원처”로 한다.③ 차량관리규정 중 제7조제5항 별지 제7호서식의 “경영전략처장(사업단(소)장)”을 “행정지원처장(사업단(소)장)”으로 한다.④ 당직근무시행내규 중 제12조제1항제7호의 “경영전략처장”을 “행정지원처장”으로 한다.⑤ 인사규정시행내규 중 제35조제1항 및 제63조제2항의 “경영전략처장”을 각각 “행정지원처장”으로 한다.⑥ 회계규정시행내규 중 제3조제1항제2호 및 제4호, 제5조의 “행정지원처장”을 각각 “AI경영전략처장”으로 한다.⑦ 재산심의회운영내규 중 제3조제2항의 “경영전략처장”을 “AI경영전략처장”으로 한다.⑧ 재해및안전관리운영시행내규 중 별표 1의 “경영전략처”를 “AI경영전략처”로 한다.",
+      "provision_id": "SchlPubRul:부산환경공단직제규정#ADDENDUM",
+      "is_future": false,
+      "source_mst": "2200000161343",
+      "source_version_uid": "",
+      "source_revision_type": "일부개정",
+      "version_enforcement_date": "20261223"
     }
   ],
   "appendices": [
@@ -875,11 +793,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2200000161343&bylNo=0001&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171047397",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173249571",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171047397",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173249571",
           "name": "",
           "file_store_url": ""
         }
@@ -900,11 +818,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2200000161343&bylNo=0002&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171047401",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173249575",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171047401",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173249575",
           "name": "",
           "file_store_url": ""
         }
@@ -925,11 +843,11 @@
       "content": "",
       "is_file_only": true,
       "view_url": "https://www.law.go.kr/LSW/admRulBylInfoPLinkR.do?admRulSeq=2200000161343&bylNo=0003&bylBrNo=00",
-      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171047405",
+      "file_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173249579",
       "files": [
         {
           "type": "hwp",
-          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171047405",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=173249579",
           "name": "",
           "file_store_url": ""
         }
@@ -960,7 +878,7 @@
     "unmatched_relations": 0,
     "ordinance_groups": 0,
     "ordinance_docs_total": 0,
-    "addenda_count": 30,
+    "addenda_count": 31,
     "appendices_count": 3,
     "attachments_count": 0
   },
