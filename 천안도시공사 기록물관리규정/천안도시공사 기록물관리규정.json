@@ -65,7 +65,9 @@
             "source_provision_id": "SchlPubRul:천안도시공사기록물관리규정#JO0001",
             "reference_id": "law:공공기록물관리에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json"
+            "target_git_path_guess": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json",
+            "target_git_path": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -213,9 +215,11 @@
             "target_url": "https://www.law.go.kr/법령/공공기록물법/제17조",
             "resolve_method": "text_supplement",
             "source_provision_id": "SchlPubRul:천안도시공사기록물관리규정#JO0008_02",
-            "reference_id": "law:공공기록물법#JO0017",
+            "reference_id": "law:공공기록물관리에관한법률#JO0017",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기록물법/법률/공공기록물법.json"
+            "target_git_path_guess": "공공기록물법/법률/공공기록물법.json",
+            "target_git_path": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -245,9 +249,11 @@
             "target_url": "https://www.law.go.kr/법령/공공기록물법/제18조",
             "resolve_method": "text_supplement",
             "source_provision_id": "SchlPubRul:천안도시공사기록물관리규정#JO0008_03",
-            "reference_id": "law:공공기록물법#JO0018",
+            "reference_id": "law:공공기록물관리에관한법률#JO0018",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기록물법/법률/공공기록물법.json"
+            "target_git_path_guess": "공공기록물법/법률/공공기록물법.json",
+            "target_git_path": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -306,7 +312,12 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표1_등록번호의 표시방법.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -331,7 +342,12 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표1_등록번호의 표시방법.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -356,7 +372,12 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표1_등록번호의 표시방법.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -381,7 +402,12 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표1_등록번호의 표시방법.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -418,7 +444,12 @@
             "target_unit": "BYL0002",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표2_진행문서파일.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -443,7 +474,12 @@
             "target_unit": "BJ0001",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지1_색인목록.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -468,7 +504,12 @@
             "target_unit": "BJ0002",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지2_기록물 이관 목록.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -493,7 +534,12 @@
             "target_unit": "BYL0003",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표3_기록물철 표지.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -518,7 +564,12 @@
             "target_unit": "BYL0003",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표3_기록물철 표지.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -543,7 +594,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표4_보존용 표지.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -568,7 +624,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표4_보존용 표지.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -633,7 +694,9 @@
             "source_provision_id": "SchlPubRul:천안도시공사기록물관리규정#JO0013_03",
             "reference_id": "law:공공기관의정보공개에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json"
+            "target_git_path_guess": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_git_path": "공공기관의 정보공개에 관한 법률/법률/공공기관의 정보공개에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -670,7 +733,12 @@
             "target_unit": "BJ0002",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지2_기록물 이관 목록.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -695,7 +763,12 @@
             "target_unit": "BJ0003",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지3_기록물이관시기 연장 신청서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -776,7 +849,12 @@
             "target_unit": "BYL0007",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0007",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표7_기록물의 보존기간별 책정기준.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -808,7 +886,11 @@
             "source_provision_id": "SchlPubRul:천안도시공사기록물관리규정#JO0017",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#JO0035",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -849,9 +931,11 @@
             "target_url": "https://www.law.go.kr/법령/공공기록물법/제43조",
             "resolve_method": "text_supplement",
             "source_provision_id": "SchlPubRul:천안도시공사기록물관리규정#JO0019",
-            "reference_id": "law:공공기록물법#JO0043",
+            "reference_id": "law:공공기록물관리에관한법률#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기록물법/법률/공공기록물법.json"
+            "target_git_path_guess": "공공기록물법/법률/공공기록물법.json",
+            "target_git_path": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -881,9 +965,11 @@
             "target_url": "https://www.law.go.kr/법령/공공기록물법/제43조",
             "resolve_method": "text_supplement",
             "source_provision_id": "SchlPubRul:천안도시공사기록물관리규정#JO0020",
-            "reference_id": "law:공공기록물법#JO0043",
+            "reference_id": "law:공공기록물관리에관한법률#JO0043",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기록물법/법률/공공기록물법.json"
+            "target_git_path_guess": "공공기록물법/법률/공공기록물법.json",
+            "target_git_path": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -920,7 +1006,12 @@
             "target_unit": "BJ0004",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지4_기록물 서면심의 의결서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -945,7 +1036,12 @@
             "target_unit": "BJ0004",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지4_기록물 서면심의 의결서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -970,7 +1066,12 @@
             "target_unit": "BJ0007",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0007",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지7_기록물평가심의회 회의록.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1002,7 +1103,11 @@
             "source_provision_id": "SchlPubRul:천안도시공사기록물관리규정#JO0022",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#JO0016",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -1027,7 +1132,12 @@
             "target_unit": "BJ0005",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지5_기록물평가 심의서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1075,7 +1185,12 @@
             "target_unit": "BYL0006",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BYL0006",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별표/별표6_보존상자 표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1211,7 +1326,12 @@
             "target_unit": "BJ0008",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지8_기록물 열람, 복사 신청서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1248,7 +1368,12 @@
             "target_unit": "BJ0009",
             "reference_id": "SchlPubRul:천안도시공사기록물관리규정#BJ0009",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json"
+            "target_git_path_guess": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_path": "천안도시공사 기록물관리규정/천안도시공사 기록물관리규정.json",
+            "target_git_file_path": "천안도시공사 기록물관리규정/별지/별지9_기록물 반출, 반입 신청서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
