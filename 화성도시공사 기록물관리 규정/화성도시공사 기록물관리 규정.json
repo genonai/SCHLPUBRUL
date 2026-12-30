@@ -65,7 +65,9 @@
             "source_provision_id": "SchlPubRul:화성도시공사기록물관리규정#JO0001",
             "reference_id": "law:공공기록물관리에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json"
+            "target_git_path_guess": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json",
+            "target_git_path": "공공기록물 관리에 관한 법률/법률/공공기록물 관리에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -215,7 +217,9 @@
             "source_provision_id": "SchlPubRul:화성도시공사기록물관리규정#JO0008_02",
             "reference_id": "law:국가재정법#JO0038",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/법률/국가재정법.json"
+            "target_git_path_guess": "국가재정법/법률/국가재정법.json",
+            "target_git_path": "국가재정법/법률/국가재정법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -235,7 +239,9 @@
             "source_provision_id": "SchlPubRul:화성도시공사기록물관리규정#JO0008_02",
             "reference_id": "law:국가재정법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/시행령/국가재정법 시행령.json"
+            "target_git_path_guess": "국가재정법/시행령/국가재정법 시행령.json",
+            "target_git_path": "국가재정법/시행령/국가재정법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -255,7 +261,9 @@
             "source_provision_id": "SchlPubRul:화성도시공사기록물관리규정#JO0008_02",
             "reference_id": "law:국가재정법시행령#JO0014",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가재정법/시행령/국가재정법 시행령.json"
+            "target_git_path_guess": "국가재정법/시행령/국가재정법 시행령.json",
+            "target_git_path": "국가재정법/시행령/국가재정법 시행령.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -325,7 +333,12 @@
             "target_unit": "BJ0002",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BJ0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별지/별지2_기록물분류기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -373,7 +386,12 @@
             "target_unit": "BJ0004",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BJ0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별지/별지4_기록물 이관연장 신청서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -454,7 +472,12 @@
             "target_unit": "BJ0006",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BJ0006",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별지/별지6_기록물평가심의서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -479,7 +502,12 @@
             "target_unit": "BJ0007",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BJ0007",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별지/별지7_기록물평가심의 의결서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -504,7 +532,12 @@
             "target_unit": "BJ0008",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BJ0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별지/별지8_기록물평가심의회 회의록.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -563,7 +596,12 @@
             "target_unit": "BJ0009",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BJ0009",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별지/별지9_기록물평가심의 서약서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -595,7 +633,11 @@
             "source_provision_id": "SchlPubRul:화성도시공사기록물관리규정#JO0022",
             "reference_id": "SchlPubRul:화성도시공사위원회참석수당지급시행내규#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 위원회참석수당지급 시행내규/화성도시공사 위원회참석수당지급 시행내규.json"
+            "target_git_path_guess": "화성도시공사 위원회참석수당지급 시행내규/화성도시공사 위원회참석수당지급 시행내규.json",
+            "target_git_path": "화성도시공사 위원회참석수당지급 시행내규/화성도시공사 위원회참석수당지급 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -632,7 +674,12 @@
             "target_unit": "BYL0010",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BYL0010",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별표/별표10_문서고의 시설ㆍ장비 및 환경 기준.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -680,7 +727,12 @@
             "target_unit": "BJ0012",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BJ0012",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별지/별지12_문서고 출입대장.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -761,7 +813,12 @@
             "target_unit": "BJ0010",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BJ0010",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별지/별지10_기록물 열람신청서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -798,7 +855,12 @@
             "target_unit": "BJ0011",
             "reference_id": "SchlPubRul:화성도시공사기록물관리규정#BJ0011",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json"
+            "target_git_path_guess": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_path": "화성도시공사 기록물관리 규정/화성도시공사 기록물관리 규정.json",
+            "target_git_file_path": "화성도시공사 기록물관리 규정/별지/별지11_기록물 반출ㆍ반입 신청서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],

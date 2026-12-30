@@ -98,7 +98,35 @@
             "source_provision_id": "SchlPubRul:회계규정시행내규#JO0004",
             "reference_id": "SchlPubRul:회계규정시행내규#JO0007",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#JO0007",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#JO0007",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#JO0007",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -123,7 +151,12 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:회계규정시행내규#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별표/별표1_회계관직 지정.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -148,7 +181,29 @@
             "target_unit": "BYL0002",
             "reference_id": "SchlPubRul:회계규정시행내규#BYL0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BYL0002",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BYL0002",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별표/별표2_재무담당관 지정.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -173,7 +228,12 @@
             "target_unit": "BYL0003",
             "reference_id": "SchlPubRul:회계규정시행내규#BYL0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별표/별표3_재무관 위임사항.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -198,7 +258,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:회계규정시행내규#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별표/별표4_징수관 위임사항.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -246,7 +311,12 @@
             "target_unit": "BYL0005",
             "reference_id": "SchlPubRul:회계규정시행내규#BYL0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별표/별표5_재정합의의 대상.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -305,7 +375,29 @@
             "target_unit": "BJ0001",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0001",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0001",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지1_총계정원장.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -330,7 +422,29 @@
             "target_unit": "BJ0002",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0002",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0002",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지2_자금수입 기록부.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -355,7 +469,36 @@
             "target_unit": "BJ0003",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0003",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0003",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0003",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지3_자금지출 기록부.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -380,7 +523,36 @@
             "target_unit": "BJ0004",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0004",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0004",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0004",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지4_수입예산 정리부.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -405,7 +577,36 @@
             "target_unit": "BJ0005",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0005",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0005",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0005",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지5_지출예산 통제원장.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -430,7 +631,36 @@
             "target_unit": "BJ0006",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0006",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0006",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0006",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0006",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지6_세입세출외 현금출납부.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -455,7 +685,36 @@
             "target_unit": "BJ0007",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0007",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0007",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0007",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0007",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지7_징수결의서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -480,7 +739,36 @@
             "target_unit": "BJ0008",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0008",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0008",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0008",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지8_납입고지서(공단납입용).hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -505,7 +793,36 @@
             "target_unit": "BJ0009",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0009",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0009",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0009",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0009",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지9_납부서(공단납입용).hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -530,7 +847,36 @@
             "target_unit": "BJ0010",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0010",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0010",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0010",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0010",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지10_과오납금 반환 청구서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -555,7 +901,36 @@
             "target_unit": "BJ0011",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0011",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0011",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0011",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0011",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지11_과오납금 반환 결의서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -580,7 +955,36 @@
             "target_unit": "BJ0012",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0012",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0012",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0012",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0012",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지12_납입고지서(대구광역시 납입용).hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -605,7 +1009,36 @@
             "target_unit": "BJ0013",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0013",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0013",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정 시행내규/public_2128359/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128359#BJ0013",
+                "is_current": true,
+                "enforcement_date": "20231227"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0013",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지13_지출결의서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -630,7 +1063,29 @@
             "target_unit": "BJ0014",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0014",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0014",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0014",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지14_반납결의서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -655,7 +1110,29 @@
             "target_unit": "BJ0015",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0015",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0015",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0015",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지15_반납고지서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -824,7 +1301,29 @@
             "target_unit": "BJ0016",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0016",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0016",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0016",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지16_자금현황 인계·인수서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -872,7 +1371,29 @@
             "target_unit": "BJ0017",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0017",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0017",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0017",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지17_유가증권 수급부.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -904,7 +1425,28 @@
             "source_provision_id": "SchlPubRul:회계규정시행내규#JO0025",
             "reference_id": "SchlPubRul:회계규정시행내규#JO0029",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#JO0029",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#JO0029",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -929,7 +1471,29 @@
             "target_unit": "BJ0018",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0018",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0018",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0018",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지18_상품권 구매 및 사용내역.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1021,7 +1585,29 @@
             "target_unit": "BJ0019",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0019",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0019",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0019",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지19_예산 전용(이용·조정) 요구서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1152,7 +1738,11 @@
             "source_provision_id": "SchlPubRul:회계규정시행내규#JO0041",
             "reference_id": "SchlPubRul:회계규정시행내규#JO0043",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1195,7 +1785,9 @@
             "source_provision_id": "SchlPubRul:회계규정시행내규#JO0043",
             "reference_id": "law:고등교육법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "고등교육법/법률/고등교육법.json"
+            "target_git_path_guess": "고등교육법/법률/고등교육법.json",
+            "target_git_path": "고등교육법/법률/고등교육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1215,7 +1807,9 @@
             "source_provision_id": "SchlPubRul:회계규정시행내규#JO0043",
             "reference_id": "law:고등교육법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "고등교육법/법률/고등교육법.json"
+            "target_git_path_guess": "고등교육법/법률/고등교육법.json",
+            "target_git_path": "고등교육법/법률/고등교육법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1235,7 +1829,9 @@
             "source_provision_id": "SchlPubRul:회계규정시행내규#JO0043",
             "reference_id": "law:비영리민간단체지원법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "비영리민간단체 지원법/법률/비영리민간단체 지원법.json"
+            "target_git_path_guess": "비영리민간단체 지원법/법률/비영리민간단체 지원법.json",
+            "target_git_path": "비영리민간단체 지원법/법률/비영리민간단체 지원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1255,7 +1851,9 @@
             "source_provision_id": "SchlPubRul:회계규정시행내규#JO0043",
             "reference_id": "law:비영리민간단체지원법#JO0002",
             "target_repo": "LAW",
-            "target_git_path_guess": "비영리민간단체 지원법/법률/비영리민간단체 지원법.json"
+            "target_git_path_guess": "비영리민간단체 지원법/법률/비영리민간단체 지원법.json",
+            "target_git_path": "비영리민간단체 지원법/법률/비영리민간단체 지원법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1275,7 +1873,9 @@
             "source_provision_id": "SchlPubRul:회계규정시행내규#JO0043",
             "reference_id": "law:건설기술진흥법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "건설기술 진흥법/법률/건설기술 진흥법.json"
+            "target_git_path_guess": "건설기술 진흥법/법률/건설기술 진흥법.json",
+            "target_git_path": "건설기술 진흥법/법률/건설기술 진흥법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1295,7 +1895,9 @@
             "source_provision_id": "SchlPubRul:회계규정시행내규#JO0043",
             "reference_id": "law:국가기술자격법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국가기술자격법/법률/국가기술자격법.json"
+            "target_git_path_guess": "국가기술자격법/법률/국가기술자격법.json",
+            "target_git_path": "국가기술자격법/법률/국가기술자격법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1320,7 +1922,29 @@
             "target_unit": "BJ0020",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0020",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0020",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0020",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지20_직무윤리 서약서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1368,7 +1992,29 @@
             "target_unit": "BJ0021",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0021",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0021",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0021",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지21_계약심의위원회 심의요청서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -1393,7 +2039,29 @@
             "target_unit": "BJ0022",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0022",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0022",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0022",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지22_제안설명서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1441,7 +2109,29 @@
             "target_unit": "BJ0023",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0023",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0023",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0023",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지23_계약심의위원회 검토의견서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -1466,7 +2156,29 @@
             "target_unit": "BJ0024",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0024",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0024",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0024",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지24_계약심의위원회 의결서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -1491,7 +2203,29 @@
             "target_unit": "BJ0025",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0025",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0025",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0025",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지25_계약심의위원회 심의결과 통보서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1528,7 +2262,29 @@
             "target_unit": "BJ0026",
             "reference_id": "SchlPubRul:회계규정시행내규#BJ0026",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json"
+            "target_git_path_guess": "회계규정시행내규/회계규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "회계규정 시행내규/public_2128023/회계규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규:public_2128023#BJ0026",
+                "is_current": true,
+                "enforcement_date": "20200921"
+              },
+              {
+                "git_path": "회계규정시행내규/회계규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:회계규정시행내규#BJ0026",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              }
+            ],
+            "target_git_path": "회계규정시행내규/회계규정시행내규.json",
+            "target_git_file_path": "회계규정시행내규/별지/별지26_계약심의위원회 회의록.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],

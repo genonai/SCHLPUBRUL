@@ -65,7 +65,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0001",
             "reference_id": "admrul:기록물관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -85,7 +89,8 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0001",
             "reference_id": "admrul:기록물관리규정#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_missing_unit": true
           }
         ],
         "images": [],
@@ -128,7 +133,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0003",
             "reference_id": "admrul:기록물관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -148,7 +157,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0003",
             "reference_id": "admrul:기록물관리규정#JO0002",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -168,7 +181,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0003",
             "reference_id": "admrul:기록물관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -188,7 +205,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0003",
             "reference_id": "admrul:기록물관리규정#JO0004",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -286,7 +307,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0010",
             "reference_id": "law:국어기본법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국어기본법/법률/국어기본법.json"
+            "target_git_path_guess": "국어기본법/법률/국어기본법.json",
+            "target_git_path": "국어기본법/법률/국어기본법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -306,7 +329,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0010",
             "reference_id": "law:국어기본법#JO0003",
             "target_repo": "LAW",
-            "target_git_path_guess": "국어기본법/법률/국어기본법.json"
+            "target_git_path_guess": "국어기본법/법률/국어기본법.json",
+            "target_git_path": "국어기본법/법률/국어기본법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -413,9 +438,30 @@
             "target_url": "https://www.law.go.kr/학칙공단/위임전결내규",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0018",
-            "reference_id": "SchlPubRul:위임전결내규#DOC",
+            "reference_id": "SchlPubRul:위임전결내규:public_2141143#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "위임전결내규/위임전결내규.json"
+            "target_git_path_guess": "위임전결내규/위임전결내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "위임전결내규/public_2141143/위임전결내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:위임전결내규:public_2141143#DOC",
+                "is_current": true,
+                "enforcement_date": "20260312"
+              },
+              {
+                "git_path": "위임전결내규/public_2142101/위임전결내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:위임전결내규:public_2142101#DOC",
+                "is_current": true,
+                "enforcement_date": "20251205"
+              }
+            ],
+            "target_git_path": "위임전결내규/public_2141143/위임전결내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -534,7 +580,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0025",
             "reference_id": "admrul:기록물관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -554,7 +604,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0025",
             "reference_id": "admrul:기록물관리규정#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -586,7 +640,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0026",
             "reference_id": "admrul:기록물관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -606,7 +664,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0026",
             "reference_id": "admrul:기록물관리규정#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -626,7 +688,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0026",
             "reference_id": "admrul:기록물관리규정#JO0013",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -658,7 +724,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0027",
             "reference_id": "admrul:기록물관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -678,7 +748,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0027",
             "reference_id": "admrul:기록물관리규정#JO0007",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -698,7 +772,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0027",
             "reference_id": "admrul:기록물관리규정#JO0008",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -961,7 +1039,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0049",
             "reference_id": "admrul:기록물관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "appendix_ref",
@@ -986,7 +1068,12 @@
             "target_unit": "BJ0001",
             "reference_id": "admrul:기록물관리규정#BJ0001",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_git_file_path": "기록물 관리 규정/별지/별지1_색인목록.hwp",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           }
         ],
         "images": [],
@@ -1095,7 +1182,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0057",
             "reference_id": "law:산업표준화법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "산업표준화법/법률/산업표준화법.json"
+            "target_git_path_guess": "산업표준화법/법률/산업표준화법.json",
+            "target_git_path": "산업표준화법/법률/산업표준화법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1149,7 +1238,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0060",
             "reference_id": "law:행정업무의운영및혁신에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "행정업무의 운영 및 혁신에 관한 규정/법률/행정업무의 운영 및 혁신에 관한 규정.json"
+            "target_git_path_guess": "행정업무의 운영 및 혁신에 관한 규정/법률/행정업무의 운영 및 혁신에 관한 규정.json",
+            "target_git_path": "행정업무의 운영 및 혁신에 관한 규정/법률/행정업무의 운영 및 혁신에 관한 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1181,7 +1272,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0061",
             "reference_id": "admrul:기록물관리규정#DOC",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_git_path": "기록물 관리 규정/기록물 관리 규정.json",
+            "target_source_repository": "ADMRUL",
+            "target_doc_target": "admrul",
+            "target_doc_kind": "행정규칙"
           },
           {
             "relation_type": "citation",
@@ -1201,7 +1296,8 @@
             "source_provision_id": "SchlPubRul:부산환경공단사무관리시행내규#JO0061",
             "reference_id": "admrul:기록물관리규정#JO0030",
             "target_repo": "ADMRUL",
-            "target_git_path_guess": "기록물관리규정/기록물관리규정.json"
+            "target_git_path_guess": "기록물관리규정/기록물관리규정.json",
+            "target_missing_unit": true
           }
         ],
         "images": [],

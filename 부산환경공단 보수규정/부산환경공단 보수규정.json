@@ -76,7 +76,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0002",
             "reference_id": "law:지방공기업법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json"
+            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json",
+            "target_git_path": "지방공기업법/법률/지방공기업법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -94,9 +96,30 @@
             "target_url": "https://www.law.go.kr/학칙공단/정관",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0002",
-            "reference_id": "SchlPubRul:정관#DOC",
+            "reference_id": "SchlPubRul:정관:public_2141291#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "정관/정관.json"
+            "target_git_path_guess": "정관/정관.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "정관/public_2127995/정관.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:정관:public_2127995#DOC",
+                "is_current": true,
+                "enforcement_date": "20230522"
+              },
+              {
+                "git_path": "정관/public_2141291/정관.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:정관:public_2141291#DOC",
+                "is_current": true,
+                "enforcement_date": "20260428"
+              }
+            ],
+            "target_git_path": "정관/public_2141291/정관.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -159,9 +182,37 @@
             "target_url": "https://www.law.go.kr/학칙공단/취업규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0006",
-            "reference_id": "SchlPubRul:취업규정#DOC",
+            "reference_id": "SchlPubRul:취업규정:public_2142161#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "취업규정/취업규정.json"
+            "target_git_path_guess": "취업규정/취업규정.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "취업규정/public_2128279/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2128279#DOC",
+                "is_current": true,
+                "enforcement_date": "20260220"
+              },
+              {
+                "git_path": "취업규정/public_2141121/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2141121#DOC",
+                "is_current": true,
+                "enforcement_date": "20260720"
+              },
+              {
+                "git_path": "취업규정/public_2142161/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2142161#DOC",
+                "is_current": true,
+                "enforcement_date": "20260922"
+              }
+            ],
+            "target_git_path": "취업규정/public_2142161/취업규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -179,9 +230,37 @@
             "target_url": "https://www.law.go.kr/학칙공단/취업규정/제34조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0006",
-            "reference_id": "SchlPubRul:취업규정#JO0034",
+            "reference_id": "SchlPubRul:취업규정:public_2142161#JO0034",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "취업규정/취업규정.json"
+            "target_git_path_guess": "취업규정/취업규정.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "취업규정/public_2128279/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2128279#JO0034",
+                "is_current": true,
+                "enforcement_date": "20260220"
+              },
+              {
+                "git_path": "취업규정/public_2141121/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2141121#JO0034",
+                "is_current": true,
+                "enforcement_date": "20260720"
+              },
+              {
+                "git_path": "취업규정/public_2142161/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2142161#JO0034",
+                "is_current": true,
+                "enforcement_date": "20260922"
+              }
+            ],
+            "target_git_path": "취업규정/public_2142161/취업규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -206,7 +285,12 @@
             "target_unit": "BYL0006",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0006",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표6_유형별 보수 지급기준.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -224,9 +308,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0006",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -251,7 +377,12 @@
             "target_unit": "BYL0006",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0006",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표6_유형별 보수 지급기준.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -310,7 +441,12 @@
             "target_unit": "BYL0006",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0006",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표6_유형별 보수 지급기준.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -328,9 +464,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0009",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -348,9 +526,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제35조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0009",
-            "reference_id": "SchlPubRul:인사규정#JO0035",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#JO0035",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0035",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0035",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0035",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0035",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0035",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -387,7 +607,12 @@
             "target_unit": "BYL0006",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0006",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표6_유형별 보수 지급기준.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -457,7 +682,12 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표1_임원의 봉급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -482,7 +712,12 @@
             "target_unit": "BYL0002",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표2_일반직의 봉급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -530,7 +765,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표4_경 력 환 산 표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -567,7 +807,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표4_경 력 환 산 표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -597,9 +842,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0018",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -642,7 +929,11 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0020",
             "reference_id": "SchlPubRul:부산환경공단보수규정#JO0017",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -662,7 +953,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0020",
             "reference_id": "law:병역법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "병역법/법률/병역법.json"
+            "target_git_path_guess": "병역법/법률/병역법.json",
+            "target_git_path": "병역법/법률/병역법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -680,9 +973,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0020",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -700,9 +1035,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제35조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0020",
-            "reference_id": "SchlPubRul:인사규정#JO0035",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#JO0035",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0035",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0035",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0035",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0035",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0035",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -720,9 +1097,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0020",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -740,9 +1159,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제24조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0020",
-            "reference_id": "SchlPubRul:인사규정#JO0024",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#JO0024",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0024",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0024",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0024",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0024",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0024",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -801,7 +1262,12 @@
             "target_unit": "BYL0007",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0007",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표7_장기 근속수당 지급 구분표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -826,7 +1292,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표4_경 력 환 산 표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -856,9 +1327,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0024",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -906,7 +1419,12 @@
             "target_unit": "BYL0008",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표8_수당지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -943,7 +1461,12 @@
             "target_unit": "BYL0008",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표8_수당지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -980,7 +1503,12 @@
             "target_unit": "BYL0008",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표8_수당지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1039,7 +1567,12 @@
             "target_unit": "BYL0008",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표8_수당지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1076,7 +1609,12 @@
             "target_unit": "BYL0008",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표8_수당지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1106,9 +1644,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0031_03",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1126,9 +1706,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제35조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0031_03",
-            "reference_id": "SchlPubRul:인사규정#JO0035",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#JO0035",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0035",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0035",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0035",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0035",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0035",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1146,9 +1768,37 @@
             "target_url": "https://www.law.go.kr/학칙공단/취업규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0031_03",
-            "reference_id": "SchlPubRul:취업규정#DOC",
+            "reference_id": "SchlPubRul:취업규정:public_2142161#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "취업규정/취업규정.json"
+            "target_git_path_guess": "취업규정/취업규정.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "취업규정/public_2128279/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2128279#DOC",
+                "is_current": true,
+                "enforcement_date": "20260220"
+              },
+              {
+                "git_path": "취업규정/public_2141121/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2141121#DOC",
+                "is_current": true,
+                "enforcement_date": "20260720"
+              },
+              {
+                "git_path": "취업규정/public_2142161/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2142161#DOC",
+                "is_current": true,
+                "enforcement_date": "20260922"
+              }
+            ],
+            "target_git_path": "취업규정/public_2142161/취업규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1166,9 +1816,37 @@
             "target_url": "https://www.law.go.kr/학칙공단/취업규정/제14조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0031_03",
-            "reference_id": "SchlPubRul:취업규정#JO0014",
+            "reference_id": "SchlPubRul:취업규정:public_2142161#JO0014",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "취업규정/취업규정.json"
+            "target_git_path_guess": "취업규정/취업규정.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "취업규정/public_2128279/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2128279#JO0014",
+                "is_current": true,
+                "enforcement_date": "20260220"
+              },
+              {
+                "git_path": "취업규정/public_2141121/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2141121#JO0014",
+                "is_current": true,
+                "enforcement_date": "20260720"
+              },
+              {
+                "git_path": "취업규정/public_2142161/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2142161#JO0014",
+                "is_current": true,
+                "enforcement_date": "20260922"
+              }
+            ],
+            "target_git_path": "취업규정/public_2142161/취업규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -1193,7 +1871,12 @@
             "target_unit": "BYL0008",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표8_수당지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1230,7 +1913,12 @@
             "target_unit": "BYL0008",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표8_수당지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1278,7 +1966,12 @@
             "target_unit": "BYL0008",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표8_수당지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1337,7 +2030,12 @@
             "target_unit": "BYL0009",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0009",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표9_퇴직급여 지급률표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1357,7 +2055,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0036",
             "reference_id": "law:근로기준법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "근로기준법/법률/근로기준법.json"
+            "target_git_path_guess": "근로기준법/법률/근로기준법.json",
+            "target_git_path": "근로기준법/법률/근로기준법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1377,7 +2077,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0036",
             "reference_id": "law:근로기준법#JO0034",
             "target_repo": "LAW",
-            "target_git_path_guess": "근로기준법/법률/근로기준법.json"
+            "target_git_path_guess": "근로기준법/법률/근로기준법.json",
+            "target_git_path": "근로기준법/법률/근로기준법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1397,7 +2099,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0036",
             "reference_id": "law:근로자퇴직급여보장법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "근로자퇴직급여보장법/법률/근로자퇴직급여보장법.json"
+            "target_git_path_guess": "근로자퇴직급여보장법/법률/근로자퇴직급여보장법.json",
+            "target_git_path": "근로자퇴직급여 보장법/법률/근로자퇴직급여 보장법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1415,9 +2119,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0036",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1435,9 +2181,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제35조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0036",
-            "reference_id": "SchlPubRul:인사규정#JO0035",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#JO0035",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0035",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0035",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0035",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0035",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0035",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1457,7 +2245,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0036",
             "reference_id": "law:근로자퇴직급여보장법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "근로자퇴직급여보장법/법률/근로자퇴직급여보장법.json"
+            "target_git_path_guess": "근로자퇴직급여보장법/법률/근로자퇴직급여보장법.json",
+            "target_git_path": "근로자퇴직급여 보장법/법률/근로자퇴직급여 보장법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1477,7 +2267,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0036",
             "reference_id": "law:공무원연금법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원연금법/법률/공무원연금법.json"
+            "target_git_path_guess": "공무원연금법/법률/공무원연금법.json",
+            "target_git_path": "공무원연금법/법률/공무원연금법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1497,7 +2289,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0036",
             "reference_id": "law:군인연금법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "군인연금법/법률/군인연금법.json"
+            "target_git_path_guess": "군인연금법/법률/군인연금법.json",
+            "target_git_path": "군인연금법/법률/군인연금법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -1517,7 +2311,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0036",
             "reference_id": "law:사립학교교직원연금법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "사립학교교직원 연금법/법률/사립학교교직원 연금법.json"
+            "target_git_path_guess": "사립학교교직원 연금법/법률/사립학교교직원 연금법.json",
+            "target_git_path": "사립학교교직원 연금법/법률/사립학교교직원 연금법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -1554,7 +2350,12 @@
             "target_unit": "BYL0010",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BYL0010",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별표/별표10_명예퇴직 수당 지급 기준.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1591,7 +2392,12 @@
             "target_unit": "BJ0001",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BJ0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별지/별지1_명예퇴직수당지급신청서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -1616,7 +2422,12 @@
             "target_unit": "BJ0002",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BJ0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별지/별지2_명 예 퇴 직 원.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1657,9 +2468,44 @@
             "target_url": "https://www.law.go.kr/학칙공단/보수규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0040",
-            "reference_id": "SchlPubRul:보수규정#DOC",
+            "reference_id": "SchlPubRul:보수규정:public_2141161#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_candidates": 4,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정/public_2127935/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2127935#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "보수규정/public_2128339/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2128339#DOC",
+                "is_current": true,
+                "enforcement_date": "20260101"
+              },
+              {
+                "git_path": "보수규정/public_2141161/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2141161#DOC",
+                "is_current": true,
+                "enforcement_date": "20261027"
+              },
+              {
+                "git_path": "보수규정/public_2142107/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2142107#DOC",
+                "is_current": true,
+                "enforcement_date": "20260428"
+              }
+            ],
+            "target_git_path": "보수규정/public_2141161/보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1677,9 +2523,37 @@
             "target_url": "https://www.law.go.kr/학칙공단/보수규정/제39조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0040",
-            "reference_id": "SchlPubRul:보수규정#JO0039",
+            "reference_id": "SchlPubRul:보수규정:public_2141161#JO0039",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정/public_2127935/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2127935#JO0039",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "보수규정/public_2128339/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2128339#JO0039",
+                "is_current": true,
+                "enforcement_date": "20260101"
+              },
+              {
+                "git_path": "보수규정/public_2141161/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2141161#JO0039",
+                "is_current": true,
+                "enforcement_date": "20261027"
+              }
+            ],
+            "target_git_path": "보수규정/public_2141161/보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1697,9 +2571,44 @@
             "target_url": "https://www.law.go.kr/학칙공단/보수규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0040",
-            "reference_id": "SchlPubRul:보수규정#DOC",
+            "reference_id": "SchlPubRul:보수규정:public_2141161#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_candidates": 4,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정/public_2127935/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2127935#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "보수규정/public_2128339/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2128339#DOC",
+                "is_current": true,
+                "enforcement_date": "20260101"
+              },
+              {
+                "git_path": "보수규정/public_2141161/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2141161#DOC",
+                "is_current": true,
+                "enforcement_date": "20261027"
+              },
+              {
+                "git_path": "보수규정/public_2142107/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2142107#DOC",
+                "is_current": true,
+                "enforcement_date": "20260428"
+              }
+            ],
+            "target_git_path": "보수규정/public_2141161/보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1717,9 +2626,13 @@
             "target_url": "https://www.law.go.kr/학칙공단/보수규정/제42조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0040",
-            "reference_id": "SchlPubRul:보수규정#JO0042",
+            "reference_id": "SchlPubRul:보수규정:public_2127935#JO0042",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2127935/보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -1744,7 +2657,12 @@
             "target_unit": "BJ0003",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BJ0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별지/별지3_조기퇴직수당지급신청서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -1769,7 +2687,12 @@
             "target_unit": "BJ0004",
             "reference_id": "SchlPubRul:부산환경공단보수규정#BJ0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json"
+            "target_git_path_guess": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_path": "부산환경공단 보수규정/부산환경공단 보수규정.json",
+            "target_git_file_path": "부산환경공단 보수규정/별지/별지4_조 기 퇴 직 원.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1799,9 +2722,44 @@
             "target_url": "https://www.law.go.kr/학칙공단/보수규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0041",
-            "reference_id": "SchlPubRul:보수규정#DOC",
+            "reference_id": "SchlPubRul:보수규정:public_2141161#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_candidates": 4,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정/public_2127935/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2127935#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "보수규정/public_2128339/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2128339#DOC",
+                "is_current": true,
+                "enforcement_date": "20260101"
+              },
+              {
+                "git_path": "보수규정/public_2141161/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2141161#DOC",
+                "is_current": true,
+                "enforcement_date": "20261027"
+              },
+              {
+                "git_path": "보수규정/public_2142107/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2142107#DOC",
+                "is_current": true,
+                "enforcement_date": "20260428"
+              }
+            ],
+            "target_git_path": "보수규정/public_2141161/보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1819,9 +2777,44 @@
             "target_url": "https://www.law.go.kr/학칙공단/보수규정/제37조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0041",
-            "reference_id": "SchlPubRul:보수규정#JO0037",
+            "reference_id": "SchlPubRul:보수규정:public_2141161#JO0037",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_candidates": 4,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정/public_2127935/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2127935#JO0037",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "보수규정/public_2128339/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2128339#JO0037",
+                "is_current": true,
+                "enforcement_date": "20260101"
+              },
+              {
+                "git_path": "보수규정/public_2141161/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2141161#JO0037",
+                "is_current": true,
+                "enforcement_date": "20261027"
+              },
+              {
+                "git_path": "보수규정/public_2142107/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2142107#JO0037",
+                "is_current": true,
+                "enforcement_date": "20260428"
+              }
+            ],
+            "target_git_path": "보수규정/public_2141161/보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1839,9 +2832,37 @@
             "target_url": "https://www.law.go.kr/학칙공단/보수규정/제39조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0041",
-            "reference_id": "SchlPubRul:보수규정#JO0039",
+            "reference_id": "SchlPubRul:보수규정:public_2141161#JO0039",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정/public_2127935/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2127935#JO0039",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "보수규정/public_2128339/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2128339#JO0039",
+                "is_current": true,
+                "enforcement_date": "20260101"
+              },
+              {
+                "git_path": "보수규정/public_2141161/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2141161#JO0039",
+                "is_current": true,
+                "enforcement_date": "20261027"
+              }
+            ],
+            "target_git_path": "보수규정/public_2141161/보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1859,9 +2880,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0041",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1879,9 +2942,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제32조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0041",
-            "reference_id": "SchlPubRul:인사규정#JO0032",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#JO0032",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0032",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0032",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0032",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0032",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0032",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1899,9 +3004,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0041",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1919,9 +3066,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제32조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0041",
-            "reference_id": "SchlPubRul:인사규정#JO0032",
+            "reference_id": "SchlPubRul:인사규정:public_2130247#JO0032",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0032",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0032",
+                "is_current": true,
+                "enforcement_date": "20250109"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0032",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0032",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0032",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -2008,7 +3197,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0047",
             "reference_id": "law:지방공무원임용령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공무원임용령/법률/지방공무원임용령.json"
+            "target_git_path_guess": "지방공무원임용령/법률/지방공무원임용령.json",
+            "target_git_path": "지방공무원 임용령/법률/지방공무원 임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2028,7 +3219,9 @@
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0047",
             "reference_id": "law:지방공무원임용령#JO0027_02",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공무원임용령/법률/지방공무원임용령.json"
+            "target_git_path_guess": "지방공무원임용령/법률/지방공무원임용령.json",
+            "target_git_path": "지방공무원 임용령/법률/지방공무원 임용령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2046,9 +3239,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/여비규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:부산환경공단보수규정#JO0047",
-            "reference_id": "SchlPubRul:여비규정#DOC",
+            "reference_id": "SchlPubRul:여비규정:public_2130973#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "여비규정/여비규정.json"
+            "target_git_path_guess": "여비규정/여비규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "여비규정/public_2127979/여비규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:여비규정:public_2127979#DOC",
+                "is_current": true,
+                "enforcement_date": "20200331"
+              },
+              {
+                "git_path": "여비규정/public_2128241/여비규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:여비규정:public_2128241#DOC",
+                "is_current": true,
+                "enforcement_date": "20240101"
+              },
+              {
+                "git_path": "여비규정/public_2130973/여비규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:여비규정:public_2130973#DOC",
+                "is_current": true,
+                "enforcement_date": "20250401"
+              },
+              {
+                "git_path": "여비규정/public_2141167/여비규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:여비규정:public_2141167#DOC",
+                "is_current": true,
+                "enforcement_date": "20241018"
+              },
+              {
+                "git_path": "여비규정/public_2142195/여비규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:여비규정:public_2142195#DOC",
+                "is_current": true,
+                "enforcement_date": "20230330"
+              }
+            ],
+            "target_git_path": "여비규정/public_2130973/여비규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
