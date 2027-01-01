@@ -76,7 +76,9 @@
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0002",
             "reference_id": "law:지방공기업법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json"
+            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json",
+            "target_git_path": "지방공기업법/법률/지방공기업법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -159,7 +161,30 @@
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0006",
             "reference_id": "SchlPubRul:취업규정#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "취업규정/취업규정.json"
+            "target_git_path_guess": "취업규정/취업규정.json",
+            "target_candidate_paths": [
+              {
+                "git_path": "취업규정/public_2128279/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2128279#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "취업규정/public_2141121/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2141121#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "취업규정/public_2142161/취업규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:취업규정:public_2142161#DOC",
+                "is_current": true,
+                "enforcement_date": "20260922"
+              }
+            ]
           },
           {
             "relation_type": "appendix_ref",
@@ -184,7 +209,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표4_가족수당, 대우수당 감액 지급 구분표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -243,7 +273,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표4_가족수당, 대우수당 감액 지급 구분표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -280,7 +315,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표4_가족수당, 대우수당 감액 지급 구분표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -323,7 +363,9 @@
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0012",
             "reference_id": "law:근로기준법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "근로기준법/법률/근로기준법.json"
+            "target_git_path_guess": "근로기준법/법률/근로기준법.json",
+            "target_git_path": "근로기준법/법률/근로기준법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -371,7 +413,12 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표1_임원의 기본급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -396,7 +443,12 @@
             "target_unit": "BYL0002",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표2_기본급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -414,9 +466,30 @@
             "target_url": "https://www.law.go.kr/학칙공단/연봉제규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0014",
-            "reference_id": "SchlPubRul:연봉제규정#DOC",
+            "reference_id": "SchlPubRul:연봉제규정:public_2128341#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "연봉제규정/연봉제규정.json"
+            "target_git_path_guess": "연봉제규정/연봉제규정.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "연봉제규정/public_2127981/연봉제규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:연봉제규정:public_2127981#DOC",
+                "is_current": true,
+                "enforcement_date": "20160811"
+              },
+              {
+                "git_path": "연봉제규정/public_2128341/연봉제규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:연봉제규정:public_2128341#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "연봉제규정/public_2128341/연봉제규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -434,9 +507,30 @@
             "target_url": "https://www.law.go.kr/학칙공단/연봉제규정/제3조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0014",
-            "reference_id": "SchlPubRul:연봉제규정#JO0003",
+            "reference_id": "SchlPubRul:연봉제규정:public_2128341#JO0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "연봉제규정/연봉제규정.json"
+            "target_git_path_guess": "연봉제규정/연봉제규정.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "연봉제규정/public_2127981/연봉제규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:연봉제규정:public_2127981#JO0003",
+                "is_current": true,
+                "enforcement_date": "20160811"
+              },
+              {
+                "git_path": "연봉제규정/public_2128341/연봉제규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:연봉제규정:public_2128341#JO0003",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "연봉제규정/public_2128341/연봉제규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -539,7 +633,12 @@
             "target_unit": "BYL0008",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표8_평가급 지급 배분율표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -557,9 +656,44 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정 시행내규",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0021",
-            "reference_id": "SchlPubRul:인사규정시행내규#DOC",
+            "reference_id": "SchlPubRul:인사규정시행내규:public_2141181#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정 시행내규/인사규정 시행내규.json"
+            "target_git_path_guess": "인사규정 시행내규/인사규정 시행내규.json",
+            "target_candidates": 4,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정 시행내규/인사규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규#DOC",
+                "is_current": true,
+                "enforcement_date": "20261126"
+              },
+              {
+                "git_path": "인사규정시행내규/public_2127989/인사규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규:public_2127989#DOC",
+                "is_current": true,
+                "enforcement_date": "20231115"
+              },
+              {
+                "git_path": "인사규정시행내규/public_2136781/인사규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규:public_2136781#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정시행내규/public_2141181/인사규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규:public_2141181#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "인사규정시행내규/public_2141181/인사규정시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -577,9 +711,37 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정 시행내규/제61조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0021",
-            "reference_id": "SchlPubRul:인사규정시행내규#JO0061",
+            "reference_id": "SchlPubRul:인사규정시행내규:public_2141181#JO0061",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정 시행내규/인사규정 시행내규.json"
+            "target_git_path_guess": "인사규정 시행내규/인사규정 시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정 시행내규/인사규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규#JO0061",
+                "is_current": true,
+                "enforcement_date": "20261126"
+              },
+              {
+                "git_path": "인사규정시행내규/public_2136781/인사규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규:public_2136781#JO0061",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정시행내규/public_2141181/인사규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규:public_2141181#JO0061",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "인사규정시행내규/public_2141181/인사규정시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -638,7 +800,12 @@
             "target_unit": "BYL0005",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표5_수당 지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -675,7 +842,12 @@
             "target_unit": "BYL0005",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표5_수당 지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -712,7 +884,12 @@
             "target_unit": "BYL0005",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표5_수당 지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -760,7 +937,12 @@
             "target_unit": "BYL0005",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표5_수당 지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -797,7 +979,12 @@
             "target_unit": "BYL0005",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표5_수당 지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -845,7 +1032,12 @@
             "target_unit": "BYL0005",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표5_수당 지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -882,7 +1074,12 @@
             "target_unit": "BYL0006",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0006",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표6_퇴직급여금 지급률표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -914,7 +1111,11 @@
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0032",
             "reference_id": "SchlPubRul:보수규정:public_2128339#JO0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -966,9 +1167,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0034",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -993,7 +1236,12 @@
             "target_unit": "BYL0007",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0007",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표7_명예퇴직금 지급기준.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1023,9 +1271,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0035",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1055,9 +1345,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0036",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1100,7 +1432,9 @@
             "source_provision_id": "SchlPubRul:보수규정:public_2128339#JO0038",
             "reference_id": "law:공무원보수규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json"
+            "target_git_path_guess": "공무원보수규정/법률/공무원보수규정.json",
+            "target_git_path": "공무원보수규정/법률/공무원보수규정.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "appendix_ref",
@@ -1125,7 +1459,12 @@
             "target_unit": "BYL0009",
             "reference_id": "SchlPubRul:보수규정:public_2128339#BYL0009",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_git_file_path": "보수규정/public_2128339/별표/별표9_파견수당 월 지급 기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],

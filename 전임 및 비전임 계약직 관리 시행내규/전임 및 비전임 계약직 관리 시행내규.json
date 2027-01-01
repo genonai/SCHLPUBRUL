@@ -65,7 +65,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0001",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -106,9 +110,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0003",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -167,7 +213,12 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_file_path": "전임 및 비전임 계약직 관리 시행내규/별표/별표1_계약직 채용자격기준.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -187,7 +238,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -207,7 +262,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0005",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -227,7 +286,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0007",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -247,7 +310,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0008",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -267,7 +334,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0009",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -287,7 +358,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0010",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -307,7 +382,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0011",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -327,7 +406,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0011",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -347,7 +430,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0012",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -367,7 +454,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0012",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -387,7 +478,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -407,7 +502,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -427,7 +526,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -447,7 +550,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0015",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -467,7 +574,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0016",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -487,7 +598,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0016",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -507,7 +622,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0017",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -527,7 +646,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0018",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -547,7 +670,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0018",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -567,7 +694,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0019",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -587,7 +718,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0019",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -607,7 +742,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0019",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -627,7 +766,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0020",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -647,7 +790,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0006",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0021",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -679,7 +826,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0007",
             "reference_id": "law:지방공기업법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json"
+            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json",
+            "target_git_path": "지방공기업법/법률/지방공기업법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -699,7 +848,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0007",
             "reference_id": "law:지방공기업법#JO0060",
             "target_repo": "LAW",
-            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json"
+            "target_git_path_guess": "지방공기업법/법률/지방공기업법.json",
+            "target_git_path": "지방공기업법/법률/지방공기업법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -731,7 +882,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0008",
             "reference_id": "law:기간제및단시간근로자보호등에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "기간제 및 단시간근로자 보호 등에 관한 법률/법률/기간제 및 단시간근로자 보호 등에 관한 법률.json"
+            "target_git_path_guess": "기간제 및 단시간근로자 보호 등에 관한 법률/법률/기간제 및 단시간근로자 보호 등에 관한 법률.json",
+            "target_git_path": "기간제 및 단시간근로자 보호 등에 관한 법률/법률/기간제 및 단시간근로자 보호 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -751,7 +904,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0008",
             "reference_id": "law:기간제및단시간근로자보호등에관한법률#JO0004",
             "target_repo": "LAW",
-            "target_git_path_guess": "기간제 및 단시간근로자 보호 등에 관한 법률/법률/기간제 및 단시간근로자 보호 등에 관한 법률.json"
+            "target_git_path_guess": "기간제 및 단시간근로자 보호 등에 관한 법률/법률/기간제 및 단시간근로자 보호 등에 관한 법률.json",
+            "target_git_path": "기간제 및 단시간근로자 보호 등에 관한 법률/법률/기간제 및 단시간근로자 보호 등에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -788,7 +943,12 @@
             "target_unit": "BJ0001",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#BJ0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_file_path": "전임 및 비전임 계약직 관리 시행내규/별지/별지1_표준 근로계약서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -825,7 +985,12 @@
             "target_unit": "BJ0003",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#BJ0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_file_path": "전임 및 비전임 계약직 관리 시행내규/별지/별지3_근무사실확인서.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -873,7 +1038,12 @@
             "target_unit": "BJ0002",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#BJ0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_file_path": "전임 및 비전임 계약직 관리 시행내규/별지/별지2_근무성적평정표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -891,9 +1061,44 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정시행내규",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0012",
-            "reference_id": "SchlPubRul:인사규정시행내규#DOC",
+            "reference_id": "SchlPubRul:인사규정시행내규:public_2141181#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정시행내규/인사규정시행내규.json"
+            "target_git_path_guess": "인사규정시행내규/인사규정시행내규.json",
+            "target_candidates": 4,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정 시행내규/인사규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규#DOC",
+                "is_current": true,
+                "enforcement_date": "20261126"
+              },
+              {
+                "git_path": "인사규정시행내규/public_2127989/인사규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규:public_2127989#DOC",
+                "is_current": true,
+                "enforcement_date": "20231115"
+              },
+              {
+                "git_path": "인사규정시행내규/public_2136781/인사규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규:public_2136781#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정시행내규/public_2141181/인사규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정시행내규:public_2141181#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "인사규정시행내규/public_2141181/인사규정시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -923,9 +1128,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -943,9 +1190,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제45조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0045",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0045",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0045",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -963,9 +1252,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제45조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0045",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0045",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0045",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -983,9 +1314,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제46조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0046",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0046",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0046",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1003,9 +1376,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제47조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0047",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0047",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0047",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1023,9 +1438,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제48조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0048",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0048",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0048",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1043,9 +1500,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제49조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0049",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0049",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0049",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1063,9 +1562,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제45조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0045",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0045",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0045",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1083,9 +1624,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제46조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0046",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0046",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0046",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1103,9 +1686,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제47조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0047",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0047",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0047",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1123,9 +1748,30 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제47조의2",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0047_02",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0047_02",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0047_02",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0047_02",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1143,9 +1789,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제48조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0048",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0048",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0048",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1163,9 +1851,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제49조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0049",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0049",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0049",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1183,9 +1913,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제45조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0045",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0045",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0045",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1203,9 +1975,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제46조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0046",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0046",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0046",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1223,9 +2037,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제47조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0047",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0047",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0047",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1243,9 +2099,30 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제47조의2",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0047_02",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0047_02",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0047_02",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0047_02",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1263,9 +2140,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제48조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0048",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0048",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0048",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1283,9 +2202,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제49조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0049",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0049",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0049",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1303,9 +2264,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제45조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0045",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0045",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0045",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1323,9 +2326,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제45조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0045",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0045",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0045",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1343,9 +2388,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제46조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0046",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0046",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0046",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1365,7 +2452,8 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
             "reference_id": "SchlPubRul:인사규정#JO0046_02",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_missing_unit": true
           },
           {
             "relation_type": "citation",
@@ -1383,9 +2471,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제47조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0047",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0047",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0047",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1403,9 +2533,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제48조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0048",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0048",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0048",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1423,9 +2595,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제49조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0049",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0049",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0049",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1443,9 +2657,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제45조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0045",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0045",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0045",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0045",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0045",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1463,9 +2719,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제46조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0046",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0046",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0046",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0046",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0046",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1483,9 +2781,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제47조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0047",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0047",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0047",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1503,9 +2843,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제47조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0047",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0047",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0047",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0047",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0047",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1523,9 +2905,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제48조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0048",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0048",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0048",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0048",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0048",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1543,9 +2967,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제49조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0013",
-            "reference_id": "SchlPubRul:인사규정#JO0049",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0049",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0049",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0049",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0049",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -1575,9 +3041,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1595,9 +3103,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제50조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0050",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0050",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0050",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1615,9 +3165,13 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제50조의2",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0050_02",
+            "reference_id": "SchlPubRul:인사규정:public_2141221#JO0050_02",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_git_path": "인사규정/public_2141221/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1635,9 +3189,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제51조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0051",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0051",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0051",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1655,9 +3251,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제52조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0052",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0052",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0052",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1675,9 +3313,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제53조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0053",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0053",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0053",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1695,9 +3375,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제54조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0054",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0054",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0054",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1715,9 +3437,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제50조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0050",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0050",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0050",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1735,9 +3499,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제51조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0051",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0051",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0051",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1755,9 +3561,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제52조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0052",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0052",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0052",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1775,9 +3623,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제53조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0053",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0053",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0053",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1795,9 +3685,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제54조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0054",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0054",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0054",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1815,9 +3747,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제50조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0050",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0050",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0050",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1835,9 +3809,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제51조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0051",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0051",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0051",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1855,9 +3871,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제51조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0051",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0051",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0051",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1875,9 +3933,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제52조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0052",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0052",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0052",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1895,9 +3995,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제53조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0053",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0053",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0053",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1915,9 +4057,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제54조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0054",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0054",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0054",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1935,9 +4119,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제50조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0050",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0050",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0050",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1955,9 +4181,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제51조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0051",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0051",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0051",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1975,9 +4243,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제52조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0052",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0052",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0052",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -1995,9 +4305,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제53조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0053",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0053",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0053",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -2015,9 +4367,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제53조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0053",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0053",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0053",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -2035,9 +4429,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제54조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0054",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0054",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0054",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -2055,9 +4491,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제50조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0050",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0050",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0050",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0050",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0050",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -2075,9 +4553,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제51조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0051",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0051",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0051",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0051",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0051",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -2095,9 +4615,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제52조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0052",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0052",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0052",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0052",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0052",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -2115,9 +4677,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제53조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0053",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0053",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0053",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0053",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0053",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "citation",
@@ -2135,9 +4739,51 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정/제54조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
-            "reference_id": "SchlPubRul:인사규정#JO0054",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#JO0054",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "인사규정/인사규정.json"
+            "target_git_path_guess": "인사규정/인사규정.json",
+            "target_candidates": 5,
+            "target_candidate_paths": [
+              {
+                "git_path": "인사규정/public_2127985/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2127985#JO0054",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "인사규정/public_2128323/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2128323#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "인사규정/public_2130247/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2130247#JO0054",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "인사규정/public_2141221/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2141221#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#JO0054",
+                "is_current": true,
+                "enforcement_date": "20260128"
+              }
+            ],
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -2200,9 +4846,44 @@
             "target_url": "https://www.law.go.kr/학칙공단/보수규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0018",
-            "reference_id": "SchlPubRul:보수규정#DOC",
+            "reference_id": "SchlPubRul:보수규정:public_2128339#DOC",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정/보수규정.json"
+            "target_git_path_guess": "보수규정/보수규정.json",
+            "target_candidates": 4,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정/public_2127935/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2127935#DOC",
+                "is_current": true,
+                "enforcement_date": "20230310"
+              },
+              {
+                "git_path": "보수규정/public_2128339/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2128339#DOC",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              },
+              {
+                "git_path": "보수규정/public_2141161/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2141161#DOC",
+                "is_current": true,
+                "enforcement_date": "20261027"
+              },
+              {
+                "git_path": "보수규정/public_2142107/보수규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정:public_2142107#DOC",
+                "is_current": true,
+                "enforcement_date": "20260428"
+              }
+            ],
+            "target_git_path": "보수규정/public_2128339/보수규정.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -2227,7 +4908,12 @@
             "target_unit": "BYL0004",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#BYL0004",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_file_path": "전임 및 비전임 계약직 관리 시행내규/별표/별표4_직급수당.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -2369,7 +5055,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0027_02",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -2389,7 +5079,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0027_02",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "internal_ref",
@@ -2409,7 +5103,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0027_02",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0014",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -2551,7 +5249,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0038",
             "reference_id": "law:관공서의공휴일에관한규정#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "관공서의 공휴일에 관한 규정/법률/관공서의 공휴일에 관한 규정.json"
+            "target_git_path_guess": "관공서의 공휴일에 관한 규정/법률/관공서의 공휴일에 관한 규정.json",
+            "target_git_path": "관공서의 공휴일에 관한 규정/법률/관공서의 공휴일에 관한 규정.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2583,7 +5283,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0039",
             "reference_id": "law:근로기준법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "근로기준법/법률/근로기준법.json"
+            "target_git_path_guess": "근로기준법/법률/근로기준법.json",
+            "target_git_path": "근로기준법/법률/근로기준법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2603,7 +5305,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0039",
             "reference_id": "law:남녀고용평등과일가정양립지원에관한법률#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률/법률/남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률.json"
+            "target_git_path_guess": "남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률/법률/남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률.json",
+            "target_git_path": "남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률/법률/남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2646,7 +5350,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0041",
             "reference_id": "law:근로기준법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "근로기준법/법률/근로기준법.json"
+            "target_git_path_guess": "근로기준법/법률/근로기준법.json",
+            "target_git_path": "근로기준법/법률/근로기준법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2678,7 +5384,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0042",
             "reference_id": "law:산업안전보건법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json"
+            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json",
+            "target_git_path": "산업안전보건법/법률/산업안전보건법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2698,7 +5406,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0042",
             "reference_id": "law:산업안전보건법#JO0129",
             "target_repo": "LAW",
-            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json"
+            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json",
+            "target_git_path": "산업안전보건법/법률/산업안전보건법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2718,7 +5428,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0042",
             "reference_id": "law:산업안전보건법#JO0129",
             "target_repo": "LAW",
-            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json"
+            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json",
+            "target_git_path": "산업안전보건법/법률/산업안전보건법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2738,7 +5450,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0042",
             "reference_id": "law:산업안전보건법#JO0130",
             "target_repo": "LAW",
-            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json"
+            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json",
+            "target_git_path": "산업안전보건법/법률/산업안전보건법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2758,7 +5472,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0042",
             "reference_id": "law:산업안전보건법#JO0131",
             "target_repo": "LAW",
-            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json"
+            "target_git_path_guess": "산업안전보건법/법률/산업안전보건법.json",
+            "target_git_path": "산업안전보건법/법률/산업안전보건법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2778,7 +5494,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0042",
             "reference_id": "law:국민건강보험법시행령#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2798,7 +5516,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0042",
             "reference_id": "law:국민건강보험법시행령#JO0025",
             "target_repo": "LAW",
-            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법시행령.json"
+            "target_git_path_guess": "국민건강보험법/시행령/국민건강보험법시행령.json",
+            "target_git_path": "국민건강보험법/시행령/국민건강보험법 시행령.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2818,7 +5538,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0042",
             "reference_id": "law:결핵예방법#DOC",
             "target_repo": "LAW",
-            "target_git_path_guess": "결핵예방법/법률/결핵예방법.json"
+            "target_git_path_guess": "결핵예방법/법률/결핵예방법.json",
+            "target_git_path": "결핵예방법/법률/결핵예방법.json",
+            "target_source_repository": "LAW"
           },
           {
             "relation_type": "citation",
@@ -2838,7 +5560,9 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0042",
             "reference_id": "law:결핵예방법#JO0011",
             "target_repo": "LAW",
-            "target_git_path_guess": "결핵예방법/법률/결핵예방법.json"
+            "target_git_path_guess": "결핵예방법/법률/결핵예방법.json",
+            "target_git_path": "결핵예방법/법률/결핵예방법.json",
+            "target_source_repository": "LAW"
           }
         ],
         "images": [],
@@ -2897,7 +5621,12 @@
             "target_unit": "BYL0003",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#BYL0003",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_file_path": "전임 및 비전임 계약직 관리 시행내규/별표/별표3_경조사별 휴가일수표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -2951,7 +5680,11 @@
             "source_provision_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0048",
             "reference_id": "SchlPubRul:전임및비전임계약직관리시행내규#JO0032",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json"
+            "target_git_path_guess": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_git_path": "전임 및 비전임 계약직 관리 시행내규/전임 및 비전임 계약직 관리 시행내규.json",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],

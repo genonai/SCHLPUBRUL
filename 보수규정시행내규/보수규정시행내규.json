@@ -81,7 +81,36 @@
             "target_unit": "BJ0001",
             "reference_id": "SchlPubRul:보수규정시행내규#BJ0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정시행내규/보수규정시행내규.json"
+            "target_git_path_guess": "보수규정시행내규/보수규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정 시행내규/public_2128375/보수규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정시행내규:public_2128375#BJ0001",
+                "is_current": true,
+                "enforcement_date": "20230101"
+              },
+              {
+                "git_path": "보수규정 시행내규/public_2134731/보수규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정시행내규:public_2134731#BJ0001",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "보수규정시행내규/보수규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정시행내규#BJ0001",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "보수규정시행내규/보수규정시행내규.json",
+            "target_git_file_path": "보수규정시행내규/별지/별지1_시간외근무일지.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           },
           {
             "relation_type": "appendix_ref",
@@ -106,7 +135,36 @@
             "target_unit": "BJ0002",
             "reference_id": "SchlPubRul:보수규정시행내규#BJ0002",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정시행내규/보수규정시행내규.json"
+            "target_git_path_guess": "보수규정시행내규/보수규정시행내규.json",
+            "target_candidates": 3,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정 시행내규/public_2128375/보수규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정시행내규:public_2128375#BJ0002",
+                "is_current": true,
+                "enforcement_date": "20230101"
+              },
+              {
+                "git_path": "보수규정 시행내규/public_2134731/보수규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정시행내규:public_2134731#BJ0002",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "보수규정시행내규/보수규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정시행내규#BJ0002",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "보수규정시행내규/보수규정시행내규.json",
+            "target_git_file_path": "보수규정시행내규/별지/별지2_시간외근무 내역표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
@@ -143,7 +201,29 @@
             "target_unit": "BYL0001",
             "reference_id": "SchlPubRul:보수규정시행내규#BYL0001",
             "target_repo": "SCHLPUBRUL",
-            "target_git_path_guess": "보수규정시행내규/보수규정시행내규.json"
+            "target_git_path_guess": "보수규정시행내규/보수규정시행내규.json",
+            "target_candidates": 2,
+            "target_candidate_paths": [
+              {
+                "git_path": "보수규정 시행내규/public_2134731/보수규정 시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정시행내규:public_2134731#BYL0001",
+                "is_current": true,
+                "enforcement_date": "20261228"
+              },
+              {
+                "git_path": "보수규정시행내규/보수규정시행내규.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:보수규정시행내규#BYL0001",
+                "is_current": true,
+                "enforcement_date": "20261231"
+              }
+            ],
+            "target_git_path": "보수규정시행내규/보수규정시행내규.json",
+            "target_git_file_path": "보수규정시행내규/별표/별표1_특별성과금 지급기준표.hwp",
+            "target_source_repository": "SCHLPUBRUL",
+            "target_doc_target": "public",
+            "target_doc_kind": "공공기관"
           }
         ],
         "images": [],
