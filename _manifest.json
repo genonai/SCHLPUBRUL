@@ -136330,13 +136330,13 @@
   "version_signature": "4dd369d8d09714bcefd87187dafcb5a5465139b56123629f7b64b3b5da1dc91e"
  },
  "admrul:public:2128279": {
-  "attempt_run": "01a2cf60-41f",
-  "attempts": 1,
+  "attempt_run": "01a2cf66-041",
+  "attempts": 0,
   "body_stats": {
    "articles": 68,
    "chars": 15457
   },
-  "collected_signature": null,
+  "collected_signature": "2a67581d284d2bd7abd7972bf47cd9207f9bc72ab014e0c42b032a4a5f01d1dc",
   "content_hash": "445cb84617ac157d57ef740ddf3eda15788d513bb3cfcbd198ac9596692ab581",
   "detail_link": "/DRF/lawService.do?OC=test&target=public&ID=2200000163497&type=HTML&mobileYn=",
   "doc_domain": "admrul",
@@ -136345,10 +136345,10 @@
   "doc_type": "공단규정",
   "emitted_signature": "edb5e01784697a52943ac28e75138cd10059affaf9b433e66bb664bec5f9a2b0",
   "enforcement_date": "20261231",
-  "export_pending": true,
+  "export_pending": null,
   "is_active": true,
-  "last_checked_at": "2027-01-01T03:52:02.331577+00:00",
-  "last_collected_at": "2027-01-01T03:52:19.951855+00:00",
+  "last_checked_at": "2027-01-01T03:58:19.491620+00:00",
+  "last_collected_at": "2027-01-01T03:58:26.263084+00:00",
   "last_error": "git update-index 실패(rc=128) /workspace/law_ai/data/SCHLPUBRUL :: 취업규정/public_2128279/본문이미지/제52조_1.gif — fatal: Unable to mark file 취업규정/public_2128279/본문이미지/제52조_1.gif",
   "last_git_error": "git update-index 실패(rc=128) /workspace/law_ai/data/SCHLPUBRUL :: 취업규정/public_2128279/본문이미지/제52조_1.gif — fatal: Unable to mark file 취업규정/public_2128279/본문이미지/제52조_1.gif",
   "last_git_error_at": "2027-01-01T03:56:21.787207+00:00",
@@ -136357,9 +136357,10 @@
   "mst": "2200000163497",
   "name": "취업규정",
   "payload_law_id": "2128279",
+  "prev_name": null,
   "promulgation_date": "20261231",
   "sanity_hold": null,
-  "status": "failed",
+  "status": "done",
   "version_count": 1,
   "version_signature": "2a67581d284d2bd7abd7972bf47cd9207f9bc72ab014e0c42b032a4a5f01d1dc"
  },
