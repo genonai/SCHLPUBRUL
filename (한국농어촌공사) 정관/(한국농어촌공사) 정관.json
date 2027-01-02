@@ -74,10 +74,10 @@
             "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0002",
-            "reference_id": "law:한국농어촌공사및농지관리기금법#DOC",
+            "reference_id": "law:한국농어촌공사법#DOC",
             "target_repo": "LAW",
             "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
+            "target_git_path": "한국농어촌공사법/법률/한국농어촌공사법.json",
             "target_source_repository": "LAW"
           }
         ],
@@ -119,10 +119,10 @@
             "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0003_02",
-            "reference_id": "law:한국농어촌공사및농지관리기금법#DOC",
+            "reference_id": "law:한국농어촌공사법#DOC",
             "target_repo": "LAW",
             "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
+            "target_git_path": "한국농어촌공사법/법률/한국농어촌공사법.json",
             "target_source_repository": "LAW"
           },
           {
@@ -141,10 +141,10 @@
             "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법/제5조의2",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0003_02",
-            "reference_id": "law:한국농어촌공사및농지관리기금법#JO0005_02",
+            "reference_id": "law:한국농어촌공사법#JO0005_02",
             "target_repo": "LAW",
             "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
+            "target_git_path": "한국농어촌공사법/법률/한국농어촌공사법.json",
             "target_source_repository": "LAW"
           }
         ],
@@ -1455,11 +1455,11 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0027",
-            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#DOC",
             "target_repo": "SCHLPUBRUL",
             "target_git_path_guess": "인사규정/인사규정.json",
-            "target_candidates": 4,
-            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_candidates": 5,
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
             "target_source_repository": "SCHLPUBRUL",
             "target_doc_target": "public",
             "target_doc_kind": "공공기관",
@@ -1476,14 +1476,14 @@
                 "source_repository": "SCHLPUBRUL",
                 "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
                 "is_current": true,
-                "enforcement_date": "20250109"
+                "enforcement_date": "20261231"
               },
               {
                 "git_path": "인사규정/public_2130247/인사규정.json",
                 "source_repository": "SCHLPUBRUL",
                 "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
                 "is_current": true,
-                "enforcement_date": "20260818"
+                "enforcement_date": "20261228"
               },
               {
                 "git_path": "인사규정/public_2141221/인사규정.json",
@@ -1491,6 +1491,13 @@
                 "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
                 "is_current": true,
                 "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
               }
             ]
           }
@@ -1682,11 +1689,11 @@
             "target_url": "https://www.law.go.kr/학칙공단/인사규정",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0030",
-            "reference_id": "SchlPubRul:인사규정:public_2130247#DOC",
+            "reference_id": "SchlPubRul:인사규정:public_2128323#DOC",
             "target_repo": "SCHLPUBRUL",
             "target_git_path_guess": "인사규정/인사규정.json",
-            "target_candidates": 4,
-            "target_git_path": "인사규정/public_2130247/인사규정.json",
+            "target_candidates": 5,
+            "target_git_path": "인사규정/public_2128323/인사규정.json",
             "target_source_repository": "SCHLPUBRUL",
             "target_doc_target": "public",
             "target_doc_kind": "공공기관",
@@ -1703,14 +1710,14 @@
                 "source_repository": "SCHLPUBRUL",
                 "provision_id": "SchlPubRul:인사규정:public_2128323#DOC",
                 "is_current": true,
-                "enforcement_date": "20250109"
+                "enforcement_date": "20261231"
               },
               {
                 "git_path": "인사규정/public_2130247/인사규정.json",
                 "source_repository": "SCHLPUBRUL",
                 "provision_id": "SchlPubRul:인사규정:public_2130247#DOC",
                 "is_current": true,
-                "enforcement_date": "20260818"
+                "enforcement_date": "20261228"
               },
               {
                 "git_path": "인사규정/public_2141221/인사규정.json",
@@ -1718,6 +1725,13 @@
                 "provision_id": "SchlPubRul:인사규정:public_2141221#DOC",
                 "is_current": true,
                 "enforcement_date": "20260805"
+              },
+              {
+                "git_path": "인사규정/public_2142105/인사규정.json",
+                "source_repository": "SCHLPUBRUL",
+                "provision_id": "SchlPubRul:인사규정:public_2142105#DOC",
+                "is_current": true,
+                "enforcement_date": "20260128"
               }
             ]
           }
@@ -1793,10 +1807,10 @@
             "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법/제5조의2",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0033",
-            "reference_id": "law:한국농어촌공사및농지관리기금법#JO0005_02",
+            "reference_id": "law:한국농어촌공사법#JO0005_02",
             "target_repo": "LAW",
             "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
+            "target_git_path": "한국농어촌공사법/법률/한국농어촌공사법.json",
             "target_source_repository": "LAW"
           },
           {
@@ -1969,10 +1983,10 @@
             "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법 시행령",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0033",
-            "reference_id": "law:한국농어촌공사및농지관리기금법시행령#DOC",
+            "reference_id": "law:한국농어촌공사법시행령#DOC",
             "target_repo": "LAW",
             "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
+            "target_git_path": "한국농어촌공사법/시행령/한국농어촌공사법 시행령.json",
             "target_source_repository": "LAW"
           },
           {
@@ -1991,10 +2005,10 @@
             "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법 시행령/제11조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0033",
-            "reference_id": "law:한국농어촌공사및농지관리기금법시행령#JO0011",
+            "reference_id": "law:한국농어촌공사법시행령#JO0011",
             "target_repo": "LAW",
             "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/시행령/한국농어촌공사 및 농지관리기금법 시행령.json",
+            "target_git_path": "한국농어촌공사법/시행령/한국농어촌공사법 시행령.json",
             "target_source_repository": "LAW"
           },
           {
@@ -2079,10 +2093,10 @@
             "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법/제11조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0033",
-            "reference_id": "law:한국농어촌공사및농지관리기금법#JO0011",
+            "reference_id": "law:한국농어촌공사법#JO0011",
             "target_repo": "LAW",
             "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
+            "target_git_path": "한국농어촌공사법/법률/한국농어촌공사법.json",
             "target_source_repository": "LAW"
           }
         ],
@@ -2734,10 +2748,10 @@
             "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0047",
-            "reference_id": "law:한국농어촌공사및농지관리기금법#DOC",
+            "reference_id": "law:한국농어촌공사법#DOC",
             "target_repo": "LAW",
             "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
+            "target_git_path": "한국농어촌공사법/법률/한국농어촌공사법.json",
             "target_source_repository": "LAW"
           },
           {
@@ -2756,10 +2770,10 @@
             "target_url": "https://www.law.go.kr/법령/한국농어촌공사 및 농지관리기금법/제23조",
             "resolve_method": "render",
             "source_provision_id": "SchlPubRul:(한국농어촌공사)정관#JO0047",
-            "reference_id": "law:한국농어촌공사및농지관리기금법#JO0023",
+            "reference_id": "law:한국농어촌공사법#JO0023",
             "target_repo": "LAW",
             "target_git_path_guess": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
-            "target_git_path": "한국농어촌공사 및 농지관리기금법/법률/한국농어촌공사 및 농지관리기금법.json",
+            "target_git_path": "한국농어촌공사법/법률/한국농어촌공사법.json",
             "target_source_repository": "LAW"
           }
         ],
